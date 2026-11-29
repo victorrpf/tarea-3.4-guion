@@ -8,7 +8,7 @@ Es una práctica individual con 10 partes y hay que hacerlas todas. Sigue el gui
 
 - **Todo se hace en github.com, con tu cuenta.** No abras VS Code, no uses Git Bash y no clones nada: vas a crear, editar y fusionar código solo con la web de GitHub.
 - GitHub está en inglés: el guion escribe los botones tal como salen.
-- Cada paso es **una acción**. Debajo tienes 👀 lo que verás y 💡 la idea importante, cuando la hay.
+- Cada paso es **una acción**. Debajo, a veces, se indica lo que verás o la idea importante.
 - Copia tal cual los nombres, los textos y los mensajes de commit. Donde pone `TU_USUARIO`, escribe tu usuario de GitHub **en minúsculas**.
 - **Mensajes de commit.** Al pulsar **Commit changes...**, GitHub (Copilot) rellena solo un mensaje en inglés y una descripción (**Extended description**). Borra los dos y escribe el mensaje del guion. Si en un pull request aparece una revisión de Copilot o el botón **Watch and fix**, no le hagas caso.
 - Si GitHub te pide **Confirm access**, confirma tu identidad (con GitHub Mobile, tu passkey o tu contraseña). Lo pide en acciones delicadas, como invitar a alguien o crear reglas.
@@ -31,19 +31,19 @@ Es una práctica individual con 10 partes y hay que hacerlas todas. Sigue el gui
 
 Acepta las condiciones de GitHub y pulsa **Next**.
 
-💡 Una organización es una cuenta compartida: nadie inicia sesión en ella; cada miembro entra con su cuenta y lo que hace queda a su nombre ([Acerca de las organizaciones](https://docs.github.com/es/organizations/collaborating-with-groups-in-organizations/about-organizations)).
+Una organización es una cuenta compartida: nadie inicia sesión en ella; cada miembro entra con su cuenta y lo que hace queda a su nombre ([Acerca de las organizaciones](https://docs.github.com/es/organizations/collaborating-with-groups-in-organizations/about-organizations)).
 
 **4.** Si GitHub te ofrece invitar a miembros, pulsa **Skip this step**. Si te sale una encuesta, sáltala.
 
-👀 La página de tu organización, `github.com/edd-TU_USUARIO`, todavía sin repositorios.
+La página de tu organización, `github.com/edd-TU_USUARIO`, todavía sin repositorios.
 
 **5.** Invita al profesor. Pestaña **People** > **Invite member** > escribe `victorrpf` y elígelo en la lista > **Invite**. En el rol, deja **Member** y pulsa **Send invitation**.
 
-💡 Una organización tiene dos roles: **Owner** (administra todo: eres tú) y **Member**. Lo que puede hacer un miembro en los repositorios lo decide el **permiso base**.
+Una organización tiene dos roles: **Owner** (administra todo: eres tú) y **Member**. Lo que puede hacer un miembro en los repositorios lo decide el **permiso base**.
 
 **6.** Comprueba el permiso base. Pestaña **Settings** de la organización > en la barra lateral, **Member privileges**. En **Base permissions** tiene que poner **Read**. Si pone otra cosa, elige **Read**.
 
-💡 Con **Read**, el profesor puede ver tus repositorios, pero no cambiar nada.
+Con **Read**, el profesor puede ver tus repositorios, pero no cambiar nada.
 
 **7.** 📸 **Evidencia 1** (`01-invitacion.png`): pestaña **People** > **Invitations**, con la invitación a `victorrpf`.
 
@@ -57,13 +57,13 @@ Acepta las condiciones de GitHub y pulsa **Next**.
 
 **10.** **Project name**: `Tarea 3.4`. **Desmarca** **Import items from repository** (todavía no tienes repositorio) y pulsa **Create project**.
 
-👀 Un tablero con tres columnas: **Todo**, **In Progress** y **Done**.
+Un tablero con tres columnas: **Todo**, **In Progress** y **Done**.
 
 **11.** Haz público el tablero. Menú **⋯** de arriba a la derecha > **Settings**. Abajo, en **Danger zone** > **Visibility**, elige **Public**.
 
 **12.** Deja al profesor solo con lectura. En la barra lateral de los ajustes, **Manage access** > **Base role**: **Read**.
 
-💡 Por defecto, todos los miembros de la organización pueden cambiar el tablero (**Write**). Con **Read** solo pueden verlo.
+Por defecto, todos los miembros de la organización pueden cambiar el tablero (**Write**). Con **Read** solo pueden verlo.
 
 **13.** Vuelve al tablero (flecha de arriba a la izquierda). Crea las tarjetas: al final de la columna **Todo**, pulsa **+ Add item**, escribe el título y pulsa **Ctrl + Intro**. Repite con las diez, en este orden:
 
@@ -82,7 +82,7 @@ Parte 10. Entrega
 
 ⚠️ Con **Intro** a secas, GitHub intenta crear una issue y te pide un repositorio: pulsa **Esc** y usa **Ctrl + Intro**.
 
-💡 Son borradores (*draft issues*): ideas apuntadas en el proyecto que todavía no pertenecen a ningún repositorio.
+Son borradores (*draft issues*): ideas apuntadas en el proyecto que todavía no pertenecen a ningún repositorio.
 
 **14.** Arrastra **Parte 1** y **Parte 2** a **Done**, y **Parte 3** a **In Progress**.
 
@@ -101,17 +101,17 @@ Parte 10. Entrega
 
 Deja vacío el cuadro de Copilot y pulsa **Create repository**.
 
-💡 Tiene que ser público: con GitHub Free, las reglas de protección de ramas y las funciones de seguridad solo funcionan en repositorios públicos. La licencia MIT deja a otros usar, cambiar y distribuir tu código; sin licencia nadie podría hacerlo, aunque el repositorio sea público ([Generar licencia para un repositorio](https://docs.github.com/es/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository)).
+Tiene que ser público: con GitHub Free, las reglas de protección de ramas y las funciones de seguridad solo funcionan en repositorios públicos. La licencia MIT deja a otros usar, cambiar y distribuir tu código; sin licencia nadie podría hacerlo, aunque el repositorio sea público ([Generar licencia para un repositorio](https://docs.github.com/es/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository)).
 
-👀 La página del repositorio, con `.gitignore`, `LICENSE` y `README.md` en la rama `main`.
+La página del repositorio, con `.gitignore`, `LICENSE` y `README.md` en la rama `main`.
 
 **16.** Enlaza el tablero. Pestaña **Projects** del repositorio > **Link a project** > marca **Tarea 3.4** > **Save**.
 
 **17.** Convierte las tarjetas de las partes 3 a 10 en issues. En el tablero, pulsa la tarjeta **Parte 3. Repositorio**; en el panel que se abre, **Convert to issue** > `hello-world`. Repite con las partes 4 a 10, en orden.
 
-👀 Cada tarjeta lleva ahora un número (`#1`, `#2`…) y aparece en la pestaña **Issues** del repositorio.
+Cada tarjeta lleva ahora un número (`#1`, `#2`…) y aparece en la pestaña **Issues** del repositorio.
 
-💡 Una issue sirve para planificar y seguir el trabajo. Al fusionar un pull request que diga `Closes #N`, GitHub cierra la issue `#N` y el tablero la pasa sola a **Done**.
+Una issue sirve para planificar y seguir el trabajo. Al fusionar un pull request que diga `Closes #N`, GitHub cierra la issue `#N` y el tablero la pasa sola a **Done**.
 
 **18.** Busca repositorios. En el buscador de arriba, escribe `language:python stars:>50000` y pulsa **Intro**: salen los repositorios de Python con más de 50 000 estrellas. Entra en uno que te interese y pulsa **Star**.
 
@@ -119,7 +119,7 @@ Deja vacío el cuadro de Copilot y pulsa **Create repository**.
 
 **20.** 📸 **Evidencia 3** (`03-estrellas.png`): tu foto de perfil > **Stars**, con los tres repositorios.
 
-💡 Las estrellas guardan los repositorios que te interesan para encontrarlos después, y son un agradecimiento a quien los mantiene ([Guardar repositorios marcados con estrellas](https://docs.github.com/es/get-started/exploring-projects-on-github/saving-repositories-with-stars)).
+Las estrellas guardan los repositorios que te interesan para encontrarlos después, y son un agradecimiento a quien los mantiene ([Guardar repositorios marcados con estrellas](https://docs.github.com/es/get-started/exploring-projects-on-github/saving-repositories-with-stars)).
 
 ---
 
@@ -131,7 +131,7 @@ Recorres el GitHub flow del tutorial [Hola mundo](https://docs.github.com/es/get
 
 **22.** Crea la rama. En la página del repositorio, pulsa el selector de ramas (pone `main`), escribe `readme-edits` y pulsa **Create branch readme-edits from main**.
 
-👀 El selector pone ahora `readme-edits`.
+El selector pone ahora `readme-edits`.
 
 **23.** Edita el README en la rama. Abre `README.md`, pulsa el lápiz (**Edit this file**) y sustituye todo el contenido por este, con tu nombre y tus tres repositorios:
 
@@ -163,11 +163,11 @@ Commit: `Crea la carpeta de evidencias`, en la rama `readme-edits`.
 
 **26.** Sube tus tres primeras evidencias. Entra en la carpeta `evidencias` (rama `readme-edits`) > **Add file > Upload files** > arrastra `01-invitacion.png`, `02-permiso-base.png` y `03-estrellas.png`. Mensaje: `Evidencias de las partes 1 a 3`, en la rama `readme-edits` > **Commit changes**.
 
-👀 GitHub vuelve a la página del repositorio, con el aviso **readme-edits had recent pushes** y el botón **Compare & pull request**.
+GitHub vuelve a la página del repositorio, con el aviso **readme-edits had recent pushes** y el botón **Compare & pull request**.
 
 **27.** Abre el pull request: **Compare & pull request** (o pestaña **Pull requests** > **New pull request** > **compare**: `readme-edits`). Título: `Hola mundo: README y estrellas`. En la descripción, escribe `Closes #` y elige en la lista **Parte 3. Repositorio**. En otra línea, lo mismo con **Parte 4. Hola mundo y pull request**. Pulsa **Create pull request**.
 
-💡 `Closes #N` enlaza el pull request con la issue: al fusionarlo, GitHub cierra las dos.
+`Closes #N` enlaza el pull request con la issue: al fusionarlo, GitHub cierra las dos.
 
 **28.** Revisa tu propio pull request. Pestaña **Files changed**. En `README.md`, pasa el ratón por la línea `Hecho por TU_NOMBRE` y pulsa el **+** azul que sale a la izquierda.
 
@@ -181,19 +181,19 @@ Hecho por TU_NOMBRE, en 1º DAW del IES La Asunción
 
 Encima del bloque escribe `Añade el curso y el instituto` y pulsa **Comment**.
 
-👀 Tu comentario con **Suggested change**: la línea antigua en rojo y la nueva en verde.
+Tu comentario con **Suggested change**: la línea antigua en rojo y la nueva en verde.
 
-💡 Así revisa el código un compañero: en lugar de explicar el cambio, lo propone escrito y el autor lo aplica con un clic. En tu propio pull request puedes comentar y sugerir, pero no aprobarlo (*Approve*) ([Inicio rápido para revisar las solicitudes de incorporación de cambios](https://docs.github.com/es/pull-requests/get-started/reviewing-pull-requests-quickstart)).
+Así revisa el código un compañero: en lugar de explicar el cambio, lo propone escrito y el autor lo aplica con un clic. En tu propio pull request puedes comentar y sugerir, pero no aprobarlo (*Approve*) ([Inicio rápido para revisar las solicitudes de incorporación de cambios](https://docs.github.com/es/pull-requests/get-started/reviewing-pull-requests-quickstart)).
 
 **30.** Aplica la sugerencia: **Commit suggestion** (o **Commit suggestions**) > deja el mensaje `Apply suggestion from @TU_USUARIO` > **Commit changes**.
 
-👀 En la pestaña **Commits** hay un tercer commit, `Apply suggestion from @TU_USUARIO`, hecho al aplicar la sugerencia.
+En la pestaña **Commits** hay un tercer commit, `Apply suggestion from @TU_USUARIO`, hecho al aplicar la sugerencia.
 
 **31.** Fusiona. Pestaña **Conversation** (si tu GitHub muestra **Overview**, el botón está en **Merge status**) > **Merge pull request** > **Confirm merge**.
 
 **32.** Pulsa **Delete branch**.
 
-👀 El pull request pone **Merged**. Las issues de las partes 3 y 4 están cerradas y, en el tablero, en **Done**.
+El pull request pone **Merged**. Las issues de las partes 3 y 4 están cerradas y, en el tablero, en **Done**.
 
 ---
 
@@ -212,9 +212,9 @@ Encima del bloque escribe `Añade el curso y el instituto` y pulsa **Comment**.
 
 Pulsa **Create** (y confirma tu identidad si te lo pide).
 
-👀 Arriba sale **Ruleset created** y, junto al nombre, **Active**.
+Arriba sale **Ruleset created** y, junto al nombre, **Active**.
 
-💡 Desde ahora, ningún cambio llega a `main` sin un pull request, tampoco los tuyos: el ruleset se aplica a todos, salvo a quien añadas a **Bypass list**. Las aprobaciones se quedan en 0 porque trabajas solo y no puedes aprobar tus propios pull requests ([Acerca de las ramas protegidas](https://docs.github.com/es/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches)).
+Desde ahora, ningún cambio llega a `main` sin un pull request, tampoco los tuyos: el ruleset se aplica a todos, salvo a quien añadas a **Bypass list**. Las aprobaciones se quedan en 0 porque trabajas solo y no puedes aprobar tus propios pull requests ([Acerca de las ramas protegidas](https://docs.github.com/es/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches)).
 
 **36.** Intenta cambiar `main` directamente. Pestaña **Code**, rama `main` > `README.md` > lápiz. Añade al final:
 
@@ -227,7 +227,7 @@ Todos los cambios llegan a `main` con un pull request.
 
 Pulsa **Commit changes...**.
 
-👀 El cuadro se llama ahora **Propose changes** y avisa: *You can't commit to main because it is a protected branch*. Solo deja **Create a new branch for this commit and start a pull request**.
+El cuadro se llama ahora **Propose changes** y avisa: *You can't commit to main because it is a protected branch*. Solo deja **Create a new branch for this commit and start a pull request**.
 
 **37.** 📸 **Evidencia 4** (`04-rama-protegida.png`): el cuadro **Propose changes** con ese aviso.
 
@@ -247,9 +247,9 @@ Como trabajas solo, haces de dos personas con tu misma cuenta: una pregunta y ot
 
 **42.** Activa los debates. **Settings** > **General** > sección **Features** > marca **Discussions** > **Set up discussions**.
 
-👀 GitHub propone un primer debate de bienvenida (**Welcome to hello-world Discussions!**). Pulsa **Start discussion**.
+GitHub propone un primer debate de bienvenida (**Welcome to hello-world Discussions!**). Pulsa **Start discussion**.
 
-💡 Los debates (*Discussions*) son para conversaciones abiertas: preguntas, ideas y anuncios. Las issues son para trabajo concreto que hay que hacer ([Acerca de los debates](https://docs.github.com/es/discussions/collaborating-with-your-community-using-discussions/about-discussions)).
+Los debates (*Discussions*) son para conversaciones abiertas: preguntas, ideas y anuncios. Las issues son para trabajo concreto que hay que hacer ([Acerca de los debates](https://docs.github.com/es/discussions/collaborating-with-your-community-using-discussions/about-discussions)).
 
 **43.** Haz una pregunta. Pestaña **Discussions** > **New discussion** > categoría **Q&A** > **Get started**. Título: `¿Por qué main está protegida?`. Texto:
 
@@ -267,7 +267,7 @@ Porque el ruleset «Proteger main» exige un pull request antes de fusionar. As�
 
 **45.** En tu respuesta, pulsa **Mark as answer**.
 
-👀 La pregunta pasa de **Unanswered** a **Answered by TU_USUARIO** y la respuesta sale arriba, en verde.
+La pregunta pasa de **Unanswered** a **Answered by TU_USUARIO** y la respuesta sale arriba, en verde.
 
 **46.** Cierra la issue de la Parte 6. Pestaña **Issues** > **Parte 6. Debate**. Escribe `Hecho en el debate «¿Por qué main está protegida?».` y pulsa **Close with comment**.
 
@@ -343,17 +343,17 @@ Commit: `Añade el workflow de CI`.
 
 **53.** Abre el pull request de `ci-python` a `main`. Título: `Integración continua con pytest`. Descripción: `Closes #` > **Parte 7. Integración continua**. **Create pull request**.
 
-👀 En el cuadro de fusión, dos comprobaciones (*checks*): **Python application / build (push)** y **Python application / build (pull_request)**. Primero en amarillo y, en un minuto, en verde: **All checks have passed**.
+En el cuadro de fusión, dos comprobaciones (*checks*): **Python application / build (push)** y **Python application / build (pull_request)**. Primero en amarillo y, en un minuto, en verde: **All checks have passed**.
 
 **54.** Rompe el código a propósito, en `ci-python`: edita `calculadora.py` y cambia `a + b` por `a - b`. Commit: `Rompe sumar a propósito`.
 
 **55.** Vuelve al pull request y espera.
 
-👀 En rojo: **All checks have failed**. Pulsa **Details** en una de ellas: en el step **Test with pytest** verás `FAILED test_calculadora.py::test_sumar - assert -1 == 5`.
+En rojo: **All checks have failed**. Pulsa **Details** en una de ellas: en el step **Test with pytest** verás `FAILED test_calculadora.py::test_sumar - assert -1 == 5`.
 
 **56.** 📸 **Evidencia 5** (`05-check-rojo.png`): el log del step **Test with pytest** con la prueba fallida.
 
-💡 Esto es la integración continua: cada push ejecuta las pruebas, y el pull request avisa de que un cambio rompe algo antes de que llegue a `main`.
+Esto es la integración continua: cada push ejecuta las pruebas, y el pull request avisa de que un cambio rompe algo antes de que llegue a `main`.
 
 **57.** Arregla el código en `ci-python`: vuelve a poner `a + b`. Commit: `Arregla sumar`.
 
@@ -371,9 +371,9 @@ Exiges que pasen las pruebas antes de fusionar y publicas la primera versión: u
 
 **61.** Exige la comprobación de CI. **Settings** > **Rulesets** > `Proteger main`. Marca **Require status checks to pass** > **Add checks** > escribe `build` y marca **build** (*GitHub Actions*). Abajo del todo, pulsa **Save changes**.
 
-👀 Arriba sale **Ruleset updated**.
+Arriba sale **Ruleset updated**.
 
-💡 Desde ahora, un pull request con las pruebas en rojo no se puede fusionar.
+Desde ahora, un pull request con las pruebas en rojo no se puede fusionar.
 
 **62.** Crea la rama `docker` desde `main`.
 
@@ -388,7 +388,7 @@ CMD ["python", "calculadora.py"]
 
 Commit: `Añade el Dockerfile`.
 
-💡 Una imagen de Docker empaqueta la aplicación con todo lo que necesita para ejecutarse: parte de una imagen con Python (`FROM`), copia la calculadora (`COPY`) y la ejecuta al arrancar (`CMD`).
+Una imagen de Docker empaqueta la aplicación con todo lo que necesita para ejecutarse: parte de una imagen con Python (`FROM`), copia la calculadora (`COPY`) y la ejecuta al arrancar (`CMD`).
 
 **64.** En `docker`: `.github/workflows/publicar-imagen.yml` (es el ejemplo de la documentación de GitHub para publicar en GitHub Packages).
 
@@ -438,7 +438,7 @@ Commit: `Añade el workflow que publica la imagen`.
 
 **65.** Abre el pull request de `docker` a `main`. Título: `Publicar la imagen de Docker`. Sin `Closes`.
 
-👀 En el cuadro de fusión, despliega la lista de comprobaciones (la flecha **∨** junto a **All checks have passed**): las dos **Python application / build** llevan la marca **Required**.
+En el cuadro de fusión, despliega la lista de comprobaciones (la flecha **∨** junto a **All checks have passed**): las dos **Python application / build** llevan la marca **Required**.
 
 **66.** 📸 **Evidencia 6** (`06-check-obligatorio.png`): el cuadro de fusión con la lista desplegada y las dos **build** como **Required**.
 
@@ -451,9 +451,9 @@ Commit: `Añade el workflow que publica la imagen`.
 
 Pulsa **Publish release**.
 
-👀 El release **Versión 1.0.0**, marcado **Latest**, con la lista de pull requests fusionados (**What's Changed**).
+El release **Versión 1.0.0**, marcado **Latest**, con la lista de pull requests fusionados (**What's Changed**).
 
-💡 Un release empaqueta una versión a partir de un tag de Git. GitHub le añade el código en un ZIP y un tarball ([Acerca de los lanzamientos](https://docs.github.com/es/repositories/releasing-projects-on-github/about-releases)).
+Un release empaqueta una versión a partir de un tag de Git. GitHub le añade el código en un ZIP y un tarball ([Acerca de los lanzamientos](https://docs.github.com/es/repositories/releasing-projects-on-github/about-releases)).
 
 **69.** Pestaña **Actions**: el workflow **Publicar la imagen de Docker** se está ejecutando. Espera a que salga en verde (menos de un minuto).
 
@@ -475,7 +475,7 @@ Pulsa **Publish release**.
 
 **75.** Pestaña **Security and quality** > en la barra lateral, **Security policy** > **Start setup**. GitHub abre un `SECURITY.md` de ejemplo. **Commit changes...** > mensaje `Añade la política de seguridad` > rama nueva `seguridad` > **Propose changes** > **Create pull request**. Fusiónalo y borra la rama.
 
-👀 Desde ahora, los pull requests muestran abajo: *Remember, contributions to this repository should follow its security policy*.
+Desde ahora, los pull requests muestran abajo: *Remember, contributions to this repository should follow its security policy*.
 
 ### Activar las funciones de seguridad
 
@@ -490,7 +490,7 @@ Cada cambio se guarda solo (**Repository settings saved**).
 
 **78.** En **CodeQL analysis**, pulsa **Set up** > **Default**. En la ventana verás los lenguajes **GitHub Actions** y **Python**. Pulsa **Enable CodeQL**.
 
-💡 CodeQL analiza el código de tu repositorio en busca de vulnerabilidades. La primera vez tarda unos minutos.
+CodeQL analiza el código de tu repositorio en busca de vulnerabilidades. La primera vez tarda unos minutos.
 
 ### Dependabot
 
@@ -503,17 +503,17 @@ requests==2.31.0
 
 Commit: `Añade requests`. Pull request `Añade requests` > fusiónalo cuando esté en verde > borra la rama.
 
-💡 `requests` es una librería muy usada para hacer peticiones web. La versión 2.31.0 es antigua a propósito: tiene vulnerabilidades conocidas, publicadas en la GitHub Advisory Database ([Alertas de Dependabot](https://docs.github.com/es/code-security/concepts/supply-chain-security/dependabot-alerts)).
+`requests` es una librería muy usada para hacer peticiones web. La versión 2.31.0 es antigua a propósito: tiene vulnerabilidades conocidas, publicadas en la GitHub Advisory Database ([Alertas de Dependabot](https://docs.github.com/es/code-security/concepts/supply-chain-security/dependabot-alerts)).
 
 **80.** Espera un par de minutos y abre **Security and quality** > **Dependabot** > **Vulnerabilities**.
 
-👀 Tres alertas de `requests` (**Moderate**), en `requirements.txt`.
+Tres alertas de `requests` (**Moderate**), en `requirements.txt`.
 
 **81.** 📸 **Evidencia 8** (`08-dependabot.png`): la lista de alertas de Dependabot.
 
 **82.** Pestaña **Pull requests**: Dependabot ha abierto `Bump requests from 2.31.0 to …`, con las etiquetas `dependencies` y `python`. Ábrelo, espera a que esté en verde, fusiónalo y borra la rama.
 
-💡 Dependabot no solo avisa: propone el pull request que sube la dependencia a una versión sin esas vulnerabilidades.
+Dependabot no solo avisa: propone el pull request que sube la dependencia a una versión sin esas vulnerabilidades.
 
 ### Secret scanning
 
@@ -527,7 +527,7 @@ TOKEN = "pega_aquí_tu_token"
 
 **Commit changes...** > rama nueva `secreto` > **Propose changes**.
 
-👀 GitHub bloquea el commit con el cuadro **Secret scanning**: *Secret scanning found a GitHub Personal Access Token secret on line 1.* Debajo salen tres motivos para saltarse el bloqueo y los botones **Cancel** y **Allow Secret**.
+GitHub bloquea el commit con el cuadro **Secret scanning**: *Secret scanning found a GitHub Personal Access Token secret on line 1.* Debajo salen tres motivos para saltarse el bloqueo y los botones **Cancel** y **Allow Secret**.
 
 **85.** 📸 **Evidencia 9** (`09-secreto-bloqueado.png`): el cuadro **Secret scanning**. **No marques ningún motivo ni pulses Allow Secret.**
 
@@ -535,13 +535,13 @@ TOKEN = "pega_aquí_tu_token"
 
 **87.** Borra el token: **Settings** > **Developer settings** > **Personal access tokens** > **Fine-grained tokens** > `prueba-push-protection` > **Delete**.
 
-💡 La push protection examina el código en busca de secretos *hardcoded* (escritos tal cual) y bloquea el push. Si un secreto llega a publicarse, borrarlo con un commit no basta: sigue en el historial; hay que revocarlo y sustituirlo (rotarlo) ([Escaneo de datos confidenciales](https://docs.github.com/es/code-security/concepts/secret-security/secret-scanning)).
+La push protection examina el código en busca de secretos *hardcoded* (escritos tal cual) y bloquea el push. Si un secreto llega a publicarse, borrarlo con un commit no basta: sigue en el historial; hay que revocarlo y sustituirlo (rotarlo) ([Escaneo de datos confidenciales](https://docs.github.com/es/code-security/concepts/secret-security/secret-scanning)).
 
 ### Code scanning
 
 **88.** **Security and quality** > **Code scanning**.
 
-👀 Una alerta: **Workflow does not contain permissions** (**Medium**), en `.github/workflows/python-app.yml`. Si no sale, espera a que termine **CodeQL** en la pestaña **Actions**.
+Una alerta: **Workflow does not contain permissions** (**Medium**), en `.github/workflows/python-app.yml`. Si no sale, espera a que termine **CodeQL** en la pestaña **Actions**.
 
 **89.** 📸 **Evidencia 10** (`10-codeql.png`): la lista de alertas de code scanning.
 
@@ -555,9 +555,9 @@ permissions:
 
 Commit: `Limita los permisos del workflow`. Pull request `Limita los permisos del workflow` > fusiona cuando esté en verde > borra la rama.
 
-👀 Desde que activaste CodeQL, cada pull request tiene más comprobaciones: **Code scanning results / CodeQL**, **CodeQL / Analyze (python)** y **CodeQL / Analyze (actions)**, además de las dos **build**.
+Desde que activaste CodeQL, cada pull request tiene más comprobaciones: **Code scanning results / CodeQL**, **CodeQL / Analyze (python)** y **CodeQL / Analyze (actions)**, además de las dos **build**.
 
-💡 Al corregir el código que desencadenó la alerta, GitHub la cierra sola ([Análisis de código](https://docs.github.com/es/code-security/concepts/code-scanning/code-scanning)).
+Al corregir el código que desencadenó la alerta, GitHub la cierra sola ([Análisis de código](https://docs.github.com/es/code-security/concepts/code-scanning/code-scanning)).
 
 **91.** Espera a que termine **CodeQL** en `main` (pestaña **Actions**) y vuelve a **Code scanning** > **Closed**.
 
