@@ -527,11 +527,11 @@ TOKEN = "pega_aquí_tu_token"
 
 **Commit changes...** > rama nueva `secreto` > **Propose changes**.
 
-👀 GitHub bloquea el commit: ha detectado un secreto (un *GitHub Fine-grained Personal Access Token*) y dice dónde está.
+👀 GitHub bloquea el commit con el cuadro **Secret scanning**: *Secret scanning found a GitHub Personal Access Token secret on line 1.* Debajo salen tres motivos para saltarse el bloqueo y los botones **Cancel** y **Allow Secret**.
 
-**85.** 📸 **Evidencia 9** (`09-secreto-bloqueado.png`): el aviso de GitHub. **No pulses ninguna opción para permitir el secreto.**
+**85.** 📸 **Evidencia 9** (`09-secreto-bloqueado.png`): el cuadro **Secret scanning**. **No marques ningún motivo ni pulses Allow Secret.**
 
-**86.** Cierra el aviso y sal sin guardar: **Cancel changes**.
+**86.** Pulsa **Cancel** y sal sin guardar: **Cancel changes**.
 
 **87.** Borra el token: **Settings** > **Developer settings** > **Personal access tokens** > **Fine-grained tokens** > `prueba-push-protection` > **Delete**.
 
