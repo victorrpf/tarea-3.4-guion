@@ -6,19 +6,19 @@ Es una práctica individual con 10 partes y hay que hacerlas todas. Sigue el gui
 
 ## ⚠️ Antes de empezar
 
-- 🌐 **Todo se hace en github.com, con tu cuenta.** No abras VS Code, no uses Git Bash y no clones nada: vas a crear, editar y fusionar código solo con la web de GitHub.
-- 🔤 GitHub está en inglés: el guion escribe los botones tal como salen.
-- 🔢 Cada paso es **una acción**. Debajo tienes 👀 lo que verás y 💡 la idea importante, cuando la hay.
-- ✍️ Copia tal cual los nombres, los textos y los mensajes de commit. Donde pone `TU_USUARIO`, escribe tu usuario de GitHub **en minúsculas**.
-- 🤖 **Mensajes de commit.** Al pulsar **Commit changes...**, GitHub (Copilot) rellena solo un mensaje en inglés y una descripción (**Extended description**). Borra los dos y escribe el mensaje del guion. Si en un pull request aparece una revisión de Copilot o el botón **Watch and fix**, no le hagas caso.
-- 🔐 Si GitHub te pide **Confirm access**, confirma tu identidad (con GitHub Mobile, tu passkey o tu contraseña). Lo pide en acciones delicadas, como invitar a alguien o crear reglas.
-- 🗂️ El tablero de la Parte 2 es el plan de la tarea: al empezar cada parte, mueve su tarjeta a **In Progress**; al terminarla, pasará sola a **Done**.
-- 📸 Hay **12 evidencias**. Cuando un paso diga **📸 Evidencia**, haz en ese momento una captura de la **pantalla completa**: pulsa **Windows + Impr Pant** y se guarda sola en **Imágenes > Capturas de pantalla**. Tienen que verse la barra de direcciones del navegador y la barra de tareas de Windows con la fecha y la hora. Cambia el nombre del archivo por el que dice el paso (por ejemplo, `01-invitacion.png`): las subirás a la carpeta `evidencias` del repositorio.
-- 🔒 El repositorio es **público**: lo que salga en las capturas lo puede ver cualquiera. Antes de cada captura, cierra lo que no quieras enseñar.
+- **Todo se hace en github.com, con tu cuenta.** No abras VS Code, no uses Git Bash y no clones nada: vas a crear, editar y fusionar código solo con la web de GitHub.
+- GitHub está en inglés: el guion escribe los botones tal como salen.
+- Cada paso es **una acción**. Debajo tienes 👀 lo que verás y 💡 la idea importante, cuando la hay.
+- Copia tal cual los nombres, los textos y los mensajes de commit. Donde pone `TU_USUARIO`, escribe tu usuario de GitHub **en minúsculas**.
+- **Mensajes de commit.** Al pulsar **Commit changes...**, GitHub (Copilot) rellena solo un mensaje en inglés y una descripción (**Extended description**). Borra los dos y escribe el mensaje del guion. Si en un pull request aparece una revisión de Copilot o el botón **Watch and fix**, no le hagas caso.
+- Si GitHub te pide **Confirm access**, confirma tu identidad (con GitHub Mobile, tu passkey o tu contraseña). Lo pide en acciones delicadas, como invitar a alguien o crear reglas.
+- El tablero de la Parte 2 es el plan de la tarea: al empezar cada parte, mueve su tarjeta a **In Progress**; al terminarla, pasará sola a **Done**.
+- Hay **12 evidencias**. Cuando un paso diga **📸 Evidencia**, haz en ese momento una captura de la **pantalla completa**: pulsa **Windows + Impr Pant** y se guarda sola en **Imágenes > Capturas de pantalla**. Tienen que verse la barra de direcciones del navegador y la barra de tareas de Windows con la fecha y la hora. Cambia el nombre del archivo por el que dice el paso (por ejemplo, `01-invitacion.png`): las subirás a la carpeta `evidencias` del repositorio.
+- El repositorio es **público**: lo que salga en las capturas lo puede ver cualquiera. Antes de cada captura, cierra lo que no quieras enseñar.
 
 ---
 
-## 1️⃣ Parte 1. Tu organización (10 min)
+## Parte 1. Tu organización (10 min)
 
 **1.** Arriba a la derecha, pulsa tu foto de perfil > **Settings**. En la barra lateral, sección **Access**, pulsa **Organizations** > **New organization**.
 
@@ -51,7 +51,7 @@ Acepta las condiciones de GitHub y pulsa **Next**.
 
 ---
 
-## 2️⃣ Parte 2. El tablero de la tarea (15 min)
+## Parte 2. El tablero de la tarea (15 min)
 
 **9.** En la página de tu organización, pestaña **Projects** > **New project**. En la ventana **Create project**, elige **Board** (en **Start from scratch**).
 
@@ -88,7 +88,7 @@ Parte 10. Entrega
 
 ---
 
-## 3️⃣ Parte 3. El repositorio (15 min)
+## Parte 3. El repositorio (15 min)
 
 **15.** En la página de tu organización, pestaña **Repositories** > **New repository**. Rellena:
 - **Owner**: `edd-TU_USUARIO`.
@@ -123,7 +123,7 @@ Deja vacío el cuadro de Copilot y pulsa **Create repository**.
 
 ---
 
-## 4️⃣ Parte 4. Hola mundo y pull request (25 min)
+## Parte 4. Hola mundo y pull request (25 min)
 
 Recorres el GitHub flow del tutorial [Hola mundo](https://docs.github.com/es/get-started/using-github/hello-world): rama, commits, pull request, revisión, fusión y borrado de la rama.
 
@@ -197,7 +197,7 @@ Encima del bloque escribe `Añade el curso y el instituto` y pulsa **Comment**.
 
 ---
 
-## 5️⃣ Parte 5. Una rama protegida (15 min)
+## Parte 5. Una rama protegida (15 min)
 
 **33.** En el tablero, mueve **Parte 5** a **In Progress**.
 
@@ -239,7 +239,7 @@ Pulsa **Commit changes...**.
 
 ---
 
-## 6️⃣ Parte 6. Un debate (10 min)
+## Parte 6. Un debate (10 min)
 
 Como trabajas solo, haces de dos personas con tu misma cuenta: una pregunta y otra responde.
 
@@ -273,7 +273,7 @@ Porque el ruleset «Proteger main» exige un pull request antes de fusionar. As�
 
 ---
 
-## 7️⃣ Parte 7. Integración continua (25 min)
+## Parte 7. Integración continua (25 min)
 
 Añades el código de la calculadora y un workflow que ejecuta sus pruebas con pytest en cada push y en cada pull request ([Integración continua](https://docs.github.com/es/actions/get-started/continuous-integration)).
 
@@ -363,7 +363,7 @@ Commit: `Añade el workflow de CI`.
 
 ---
 
-## 8️⃣ Parte 8. Release y paquete (25 min)
+## Parte 8. Release y paquete (25 min)
 
 Exiges que pasen las pruebas antes de fusionar y publicas la primera versión: un release que lanza un workflow y publica la calculadora como imagen de Docker en GitHub Packages (despliegue continuo).
 
@@ -467,7 +467,7 @@ Pulsa **Publish release**.
 
 ---
 
-## 9️⃣ Parte 9. Seguridad (40 min)
+## Parte 9. Seguridad (40 min)
 
 **74.** En el tablero, mueve **Parte 9** a **In Progress**.
 
@@ -569,7 +569,7 @@ Commit: `Limita los permisos del workflow`. Pull request `Limita los permisos de
 
 ---
 
-## 🔟 Parte 10. Entrega (10 min)
+## Parte 10. Entrega (10 min)
 
 **95.** En el tablero, mueve **Parte 10** a **In Progress**.
 
