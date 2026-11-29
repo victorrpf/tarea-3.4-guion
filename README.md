@@ -212,6 +212,8 @@ Encima del bloque escribe `Añade el curso y el instituto` y pulsa **Comment**.
 
 Pulsa **Create** (y confirma tu identidad si te lo pide).
 
+👀 Arriba sale **Ruleset created** y, junto al nombre, **Active**.
+
 💡 Desde ahora, ningún cambio llega a `main` sin un pull request, tampoco los tuyos: el ruleset se aplica a todos, salvo a quien añadas a **Bypass list**. Las aprobaciones se quedan en 0 porque trabajas solo y no puedes aprobar tus propios pull requests ([Acerca de las ramas protegidas](https://docs.github.com/es/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches)).
 
 **36.** Intenta cambiar `main` directamente. Pestaña **Code**, rama `main` > `README.md` > lápiz. Añade al final:
@@ -225,9 +227,11 @@ Todos los cambios llegan a `main` con un pull request.
 
 Pulsa **Commit changes...**.
 
-**37.** 📸 **Evidencia 4** (`04-rama-protegida.png`): el cuadro del commit, donde GitHub no te deja hacerlo en `main`.
+👀 El cuadro se llama ahora **Propose changes** y avisa: *You can't commit to main because it is a protected branch*. Solo deja **Create a new branch for this commit and start a pull request**.
 
-**38.** Haz el commit en una rama nueva. Mensaje `Añade las normas del repositorio`, rama `normas` > **Propose changes**. En la página siguiente, título `Normas del repositorio`, descripción `Closes #` > **Parte 5. Rama protegida** > **Create pull request**.
+**37.** 📸 **Evidencia 4** (`04-rama-protegida.png`): el cuadro **Propose changes** con ese aviso.
+
+**38.** Haz el commit en una rama nueva. Mensaje `Añade las normas del repositorio` (borra la descripción). En el nombre de la rama, cambia `TU_USUARIO-patch-1` por `normas` > **Propose changes**. En la página siguiente, título `Normas del repositorio`, descripción `Closes #` > **Parte 5. Rama protegida** > **Create pull request**.
 
 **39.** Sube la evidencia 4 a esta rama: selector de ramas > `normas` > carpeta `evidencias` > **Add file > Upload files** > `04-rama-protegida.png`. Mensaje `Evidencia de la parte 5`, en la rama `normas`.
 
@@ -365,7 +369,9 @@ Exiges que pasen las pruebas antes de fusionar y publicas la primera versión: u
 
 **60.** En el tablero, mueve **Parte 8** a **In Progress**.
 
-**61.** Exige la comprobación de CI. **Settings** > **Rulesets** > `Proteger main`. Marca **Require status checks to pass** > **Add checks** > escribe `build` y elígelo. Pulsa **Save changes**.
+**61.** Exige la comprobación de CI. **Settings** > **Rulesets** > `Proteger main`. Marca **Require status checks to pass** > **Add checks** > escribe `build` y marca **build** (*GitHub Actions*). Abajo del todo, pulsa **Save changes**.
+
+👀 Arriba sale **Ruleset updated**.
 
 💡 Desde ahora, un pull request con las pruebas en rojo no se puede fusionar.
 
@@ -432,9 +438,9 @@ Commit: `Añade el workflow que publica la imagen`.
 
 **65.** Abre el pull request de `docker` a `main`. Título: `Publicar la imagen de Docker`. Sin `Closes`.
 
-👀 En el cuadro de fusión, las comprobaciones **build** llevan la marca **Required**.
+👀 En el cuadro de fusión, despliega la lista de comprobaciones (la flecha **∨** junto a **All checks have passed**): las dos **Python application / build** llevan la marca **Required**.
 
-**66.** 📸 **Evidencia 6** (`06-check-obligatorio.png`): el cuadro de fusión con **build** como **Required**.
+**66.** 📸 **Evidencia 6** (`06-check-obligatorio.png`): el cuadro de fusión con la lista desplegada y las dos **build** como **Required**.
 
 **67.** Cuando esté en verde: **Merge pull request** > **Confirm merge** > **Delete branch**.
 
@@ -549,7 +555,7 @@ permissions:
 
 Commit: `Limita los permisos del workflow`. Pull request `Limita los permisos del workflow` > fusiona cuando esté en verde > borra la rama.
 
-👀 Desde que activaste CodeQL, cada pull request tiene más comprobaciones: **CodeQL**, **Analyze (python)** y **Analyze (actions)**, además de las dos **build**.
+👀 Desde que activaste CodeQL, cada pull request tiene más comprobaciones: **Code scanning results / CodeQL**, **CodeQL / Analyze (python)** y **CodeQL / Analyze (actions)**, además de las dos **build**.
 
 💡 Al corregir el código que desencadenó la alerta, GitHub la cierra sola ([Análisis de código](https://docs.github.com/es/code-security/concepts/code-scanning/code-scanning)).
 
@@ -602,7 +608,7 @@ No cambies nada del repositorio, del tablero ni de la organización hasta tener 
 | Síntoma | Solución |
 |---|---|
 | Al crear una tarjeta, GitHub pide un repositorio | Has pulsado **Intro**. Pulsa **Esc** y crea la tarjeta con **Ctrl + Intro**. |
-| No puedo hacer commit en `main` | Es la rama protegida (Parte 5): elige **Create a new branch for this commit and start a pull request**. |
+| *You can't commit to main because it is a protected branch* | Es la rama protegida (Parte 5): haz el commit en una rama nueva y abre un pull request. |
 | GitHub pide **Confirm access** | Confirma tu identidad con GitHub Mobile, tu passkey o tu contraseña. |
 | He subido una evidencia a la rama equivocada | Súbela otra vez a la rama del pull request que toca. La copia de más no molesta. |
 | No sale ninguna comprobación en el pull request | El workflow tiene que estar en `.github/workflows/` y el YAML, con los espacios exactos. Compáralo línea a línea con el guion. |
