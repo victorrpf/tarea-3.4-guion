@@ -70,13 +70,15 @@ Parte 10. Entrega
 
 Ojo: con **Intro** a secas, GitHub pide un repositorio. Pulsa **Esc** y usa **Ctrl + Intro**.
 
-**14.** Arrastra **Parte 1** y **Parte 2** a **Done**, y **Parte 3** a **In Progress**.
+**14.** Asígnate cada tarjeta: púlsala y, en el panel de la derecha, **Assignees** > **Add assignees...** > tu usuario.
+
+**15.** Arrastra **Parte 1** y **Parte 2** a **Done**, y **Parte 3** a **In Progress**.
 
 ---
 
 ## Parte 3. El repositorio
 
-**15.** En la página de tu organización, pestaña **Repositories** > **New repository**. Rellena:
+**16.** En la página de tu organización, pestaña **Repositories** > **New repository**. Rellena:
 - **Owner**: `edd-TU_USUARIO`.
 - **Repository name**: `hello-world`.
 - **Description**: `Tarea 3.4 de Entornos de Desarrollo`.
@@ -89,17 +91,17 @@ Deja vacío el cuadro de Copilot y pulsa **Create repository**.
 
 Tiene que ser público: con GitHub Free, las ramas protegidas y la seguridad solo funcionan en repositorios públicos.
 
-**16.** Enlaza el tablero. Pestaña **Projects** del repositorio > **Link a project** > marca **Tarea 3.4** > **Save**.
+**17.** Enlaza el tablero. Pestaña **Projects** del repositorio > **Link a project** > marca **Tarea 3.4** > **Save**.
 
-**17.** Convierte las tarjetas de las partes 3 a 10 en issues. En el tablero, pulsa la tarjeta **Parte 3. Repositorio**; en el panel que se abre, **Convert to issue** > `hello-world`. Repite con las partes 4 a 10, en orden.
+**18.** Convierte las tarjetas de las partes 3 a 10 en issues. En el tablero, pulsa la tarjeta **Parte 3. Repositorio**; en el panel que se abre, **Convert to issue** > `hello-world`. Repite con las partes 4 a 10, en orden.
 
 Al fusionar un pull request que diga `Closes #N`, GitHub cierra la issue `#N` y el tablero la pasa a **Done**.
 
-**18.** En el buscador de arriba, busca `language:python stars:>50000` (repositorios de Python con más de 50 000 estrellas). Entra en uno que te interese y pulsa **Star**.
+**19.** En el buscador de arriba, busca `language:python stars:>50000` (repositorios de Python con más de 50 000 estrellas). Entra en uno que te interese y pulsa **Star**.
 
-**19.** Marca con estrella otros dos: uno de una herramienta que uses en clase (por ejemplo, `microsoft/vscode` o `git/git`) y otro que encuentres tú con el buscador.
+**20.** Marca con estrella otros dos: uno de una herramienta que uses en clase (por ejemplo, `microsoft/vscode` o `git/git`) y otro que encuentres tú con el buscador.
 
-**20.** 📸 **Evidencia 3** (`03-estrellas.png`): tu foto de perfil > **Stars**, con los tres repositorios.
+**21.** 📸 **Evidencia 3** (`03-estrellas.png`): tu foto de perfil > **Stars**, con los tres repositorios.
 
 ---
 
@@ -107,11 +109,11 @@ Al fusionar un pull request que diga `Closes #N`, GitHub cierra la issue `#N` y 
 
 Recorres el GitHub flow del tutorial [Hola mundo](https://docs.github.com/es/get-started/using-github/hello-world): rama, commits, pull request, revisión y fusión.
 
-**21.** En el tablero, mueve **Parte 4** a **In Progress**.
+**22.** En el tablero, mueve **Parte 4** a **In Progress**.
 
-**22.** Crea la rama. En la página del repositorio, pulsa el selector de ramas (pone `main`), escribe `readme-edits` y pulsa **Create branch readme-edits from main**.
+**23.** Crea la rama. En la página del repositorio, pulsa el selector de ramas (pone `main`), escribe `readme-edits` y pulsa **Create branch readme-edits from main**.
 
-**23.** Edita el README en la rama. Abre `README.md`, pulsa el lápiz (**Edit this file**) y sustituye todo el contenido por este, con tu nombre y tus tres repositorios:
+**24.** Edita el README en la rama. Abre `README.md`, pulsa el lápiz (**Edit this file**) y sustituye todo el contenido por este, con tu nombre y tus tres repositorios:
 
 ```markdown
 # hello-world
@@ -129,9 +131,9 @@ Hecho por TU_NOMBRE
 
 Escribe solo tu nombre, sin apellidos.
 
-**24.** **Commit changes...** > mensaje `Añade mis repositorios con estrella` (borra la descripción) > deja marcado **Commit directly to the readme-edits branch** > **Commit changes**.
+**25.** **Commit changes...** > mensaje `Añade mis repositorios con estrella` (borra la descripción) > deja marcado **Commit directly to the readme-edits branch** > **Commit changes**.
 
-**25.** Crea la carpeta de evidencias. Pestaña **Code**, con la rama `readme-edits` > **Add file > Create new file**. Nombre: `evidencias/README.md` (al escribir la barra, GitHub crea la carpeta). Contenido:
+**26.** Crea la carpeta de evidencias. Pestaña **Code**, con la rama `readme-edits` > **Add file > Create new file**. Nombre: `evidencias/README.md` (al escribir la barra, GitHub crea la carpeta). Contenido:
 
 ```markdown
 # Evidencias de la Tarea 3.4
@@ -139,13 +141,13 @@ Escribe solo tu nombre, sin apellidos.
 
 Commit: `Crea la carpeta de evidencias`, en la rama `readme-edits`.
 
-**26.** Sube tus tres primeras evidencias. Entra en la carpeta `evidencias` (rama `readme-edits`) > **Add file > Upload files** > arrastra `01-invitacion.png`, `02-permiso-base.png` y `03-estrellas.png`. Mensaje: `Evidencias de las partes 1 a 3`, en la rama `readme-edits` > **Commit changes**.
+**27.** Sube tus tres primeras evidencias. Entra en la carpeta `evidencias` (rama `readme-edits`) > **Add file > Upload files** > arrastra `01-invitacion.png`, `02-permiso-base.png` y `03-estrellas.png`. Mensaje: `Evidencias de las partes 1 a 3`, en la rama `readme-edits` > **Commit changes**.
 
-**27.** Pulsa **Compare & pull request**, que sale arriba. Título: `Hola mundo: README y estrellas`. En la descripción, escribe `Closes #` y elige en la lista **Parte 3. Repositorio**. En otra línea, lo mismo con **Parte 4. Hola mundo y pull request**. Pulsa **Create pull request**.
+**28.** Pulsa **Compare & pull request**, que sale arriba. Título: `Hola mundo: README y estrellas`. En la descripción, escribe `Closes #` y elige en la lista **Parte 3. Repositorio**. En otra línea, lo mismo con **Parte 4. Hola mundo y pull request**. Pulsa **Create pull request**.
 
-**28.** Revisa tu propio pull request. Pestaña **Files changed**. En `README.md`, pasa el ratón por la línea `Hecho por TU_NOMBRE` y pulsa el **+** azul que sale a la izquierda.
+**29.** Revisa tu propio pull request. Pestaña **Files changed**. En `README.md`, pasa el ratón por la línea `Hecho por TU_NOMBRE` y pulsa el **+** azul que sale a la izquierda.
 
-**29.** En el cuadro de comentario, pulsa **Add a suggestion**. Sale un bloque `suggestion` con la línea. Déjalo así:
+**30.** En el cuadro de comentario, pulsa **Add a suggestion**. Sale un bloque `suggestion` con la línea. Déjalo así:
 
 ````
 ```suggestion
@@ -157,11 +159,11 @@ Encima del bloque escribe `Añade el curso y el instituto` y pulsa **Comment**.
 
 En tu propio pull request puedes sugerir cambios, pero no aprobarlo.
 
-**30.** Aplica la sugerencia: **Commit suggestion** (o **Commit suggestions**) > deja el mensaje `Apply suggestion from @TU_USUARIO` > **Commit changes**.
+**31.** Aplica la sugerencia: **Commit suggestion** (o **Commit suggestions**) > deja el mensaje `Apply suggestion from @TU_USUARIO` > **Commit changes**.
 
-**31.** Fusiona. Pestaña **Conversation** (en la vista **Overview**, está en **Merge status**) > **Merge pull request** > **Confirm merge**.
+**32.** Fusiona. Pestaña **Conversation** (en la vista **Overview**, está en **Merge status**) > **Merge pull request** > **Confirm merge**.
 
-**32.** Pulsa **Delete branch**.
+**33.** Pulsa **Delete branch**.
 
 Las issues de las partes 3 y 4 se cierran y pasan a **Done**.
 
@@ -169,11 +171,11 @@ Las issues de las partes 3 y 4 se cierran y pasan a **Done**.
 
 ## Parte 5. Una rama protegida
 
-**33.** En el tablero, mueve **Parte 5** a **In Progress**.
+**34.** En el tablero, mueve **Parte 5** a **In Progress**.
 
-**34.** Crea un conjunto de reglas (*ruleset*). En el repositorio: **Settings** > en la barra lateral, **Rulesets** > **New ruleset** > **New branch ruleset**.
+**35.** Crea un conjunto de reglas (*ruleset*). En el repositorio: **Settings** > en la barra lateral, **Rulesets** > **New ruleset** > **New branch ruleset**.
 
-**35.** Rellena:
+**36.** Rellena:
 - **Ruleset Name**: `Proteger main`.
 - **Enforcement status**: cámbialo a **Active** (sale **Disabled**).
 - **Target branches** > **Add target** > **Include default branch**.
@@ -184,7 +186,7 @@ Pulsa **Create**.
 
 Desde ahora nada llega a `main` sin pull request, tampoco lo tuyo. Las aprobaciones van en 0 porque no puedes aprobar tus propios pull requests.
 
-**36.** Intenta cambiar `main` directamente. Pestaña **Code**, rama `main` > `README.md` > lápiz. Añade al final:
+**37.** Intenta cambiar `main` directamente. Pestaña **Code**, rama `main` > `README.md` > lápiz. Añade al final:
 
 ```markdown
 
@@ -197,13 +199,13 @@ Pulsa **Commit changes...**.
 
 GitHub avisa: *You can't commit to main because it is a protected branch*.
 
-**37.** 📸 **Evidencia 4** (`04-rama-protegida.png`): el cuadro **Propose changes** con ese aviso.
+**38.** 📸 **Evidencia 4** (`04-rama-protegida.png`): el cuadro **Propose changes** con ese aviso.
 
-**38.** Haz el commit en una rama nueva. Mensaje `Añade las normas del repositorio` (borra la descripción). En el nombre de la rama, cambia `TU_USUARIO-patch-1` por `normas` > **Propose changes**. En la página siguiente, título `Normas del repositorio`, descripción `Closes #` > **Parte 5. Rama protegida** > **Create pull request**.
+**39.** Haz el commit en una rama nueva. Mensaje `Añade las normas del repositorio` (borra la descripción). En el nombre de la rama, cambia `TU_USUARIO-patch-1` por `normas` > **Propose changes**. En la página siguiente, título `Normas del repositorio`, descripción `Closes #` > **Parte 5. Rama protegida** > **Create pull request**.
 
-**39.** Sube la evidencia 4 a esta rama: selector de ramas > `normas` > carpeta `evidencias` > **Add file > Upload files** > `04-rama-protegida.png`. Mensaje `Evidencia de la parte 5`, en la rama `normas`.
+**40.** Sube la evidencia 4 a esta rama: selector de ramas > `normas` > carpeta `evidencias` > **Add file > Upload files** > `04-rama-protegida.png`. Mensaje `Evidencia de la parte 5`, en la rama `normas`.
 
-**40.** En el pull request: **Merge pull request** > **Confirm merge** > **Delete branch**.
+**41.** En el pull request: **Merge pull request** > **Confirm merge** > **Delete branch**.
 
 ---
 
@@ -211,13 +213,13 @@ GitHub avisa: *You can't commit to main because it is a protected branch*.
 
 Como trabajas solo, haces de dos personas con tu misma cuenta: una pregunta y otra responde.
 
-**41.** En el tablero, mueve **Parte 6** a **In Progress**.
+**42.** En el tablero, mueve **Parte 6** a **In Progress**.
 
-**42.** Activa los debates. **Settings** > **General** > sección **Features** > marca **Discussions** > **Set up discussions** > **Start discussion** (es un debate de bienvenida).
+**43.** Activa los debates. **Settings** > **General** > sección **Features** > marca **Discussions** > **Set up discussions** > **Start discussion** (es un debate de bienvenida).
 
 Los debates (*Discussions*) son para conversaciones abiertas; las issues, para trabajo concreto.
 
-**43.** Haz una pregunta. Pestaña **Discussions** > **New discussion** > categoría **Q&A** > **Get started**. Título: `¿Por qué main está protegida?`. Texto:
+**44.** Haz una pregunta. Pestaña **Discussions** > **New discussion** > categoría **Q&A** > **Get started**. Título: `¿Por qué main está protegida?`. Texto:
 
 ```
 He intentado editar el README directamente en main y GitHub no me ha dejado. ¿Por qué?
@@ -225,15 +227,15 @@ He intentado editar el README directamente en main y GitHub no me ha dejado. ¿P
 
 Pulsa **Start discussion**.
 
-**44.** Responde a tu pregunta. Abajo, en **Suggest an answer**, escribe y pulsa **Comment**:
+**45.** Responde a tu pregunta. Abajo, en **Suggest an answer**, escribe y pulsa **Comment**:
 
 ```
 Porque el ruleset «Proteger main» exige un pull request antes de fusionar. Así cada cambio se puede revisar antes de llegar a main.
 ```
 
-**45.** En tu respuesta, pulsa **Mark as answer**.
+**46.** En tu respuesta, pulsa **Mark as answer**.
 
-**46.** Cierra la issue de la Parte 6. Pestaña **Issues** > **Parte 6. Debate**. Escribe `Hecho en el debate «¿Por qué main está protegida?».` y pulsa **Close with comment**.
+**47.** Cierra la issue de la Parte 6. Pestaña **Issues** > **Parte 6. Debate**. Escribe `Hecho en el debate «¿Por qué main está protegida?».` y pulsa **Close with comment**.
 
 ---
 
@@ -241,11 +243,11 @@ Porque el ruleset «Proteger main» exige un pull request antes de fusionar. As�
 
 Añades una calculadora y un workflow que ejecuta sus pruebas con pytest en cada push y pull request.
 
-**47.** En el tablero, mueve **Parte 7** a **In Progress**.
+**48.** En el tablero, mueve **Parte 7** a **In Progress**.
 
-**48.** Crea la rama `ci-python` desde `main` con el selector de ramas.
+**49.** Crea la rama `ci-python` desde `main` con el selector de ramas.
 
-**49.** Con la rama `ci-python`: **Add file > Create new file**. Nombre: `calculadora.py`. Contenido:
+**50.** Con la rama `ci-python`: **Add file > Create new file**. Nombre: `calculadora.py`. Contenido:
 
 ```python
 def sumar(a, b):
@@ -258,7 +260,7 @@ if __name__ == "__main__":
 
 Commit: `Añade la calculadora`, en la rama `ci-python`.
 
-**50.** Otro archivo en `ci-python`: `test_calculadora.py`.
+**51.** Otro archivo en `ci-python`: `test_calculadora.py`.
 
 ```python
 from calculadora import sumar
@@ -270,7 +272,7 @@ def test_sumar():
 
 Commit: `Añade la prueba de sumar`.
 
-**51.** Otro archivo en `ci-python`: `requirements.txt`.
+**52.** Otro archivo en `ci-python`: `requirements.txt`.
 
 ```
 pytest==9.2.0
@@ -278,7 +280,7 @@ pytest==9.2.0
 
 Commit: `Añade las dependencias`.
 
-**52.** El workflow, en `ci-python`: `.github/workflows/python-app.yml`. Cópialo tal cual: en YAML cuentan los espacios.
+**53.** El workflow, en `ci-python`: `.github/workflows/python-app.yml`. Cópialo tal cual: en YAML cuentan los espacios.
 
 ```yaml
 name: Python application
@@ -305,25 +307,25 @@ jobs:
 
 Commit: `Añade el workflow de CI`.
 
-**53.** Abre el pull request de `ci-python` a `main`. Título: `Integración continua con pytest`. Descripción: `Closes #` > **Parte 7. Integración continua**. **Create pull request**.
+**54.** Abre el pull request de `ci-python` a `main`. Título: `Integración continua con pytest`. Descripción: `Closes #` > **Parte 7. Integración continua**. **Create pull request**.
 
 Salen dos comprobaciones **build**: primero en amarillo y, en un minuto, en verde (**All checks have passed**).
 
-**54.** Rompe el código a propósito, en `ci-python`: edita `calculadora.py` y cambia `a + b` por `a - b`. Commit: `Rompe sumar a propósito`.
+**55.** Rompe el código a propósito, en `ci-python`: edita `calculadora.py` y cambia `a + b` por `a - b`. Commit: `Rompe sumar a propósito`.
 
-**55.** Vuelve al pull request y espera.
+**56.** Vuelve al pull request y espera.
 
 Sale en rojo (**All checks have failed**). En **Details**, el step **Test with pytest** muestra `FAILED test_calculadora.py::test_sumar - assert -1 == 5`.
 
-**56.** 📸 **Evidencia 5** (`05-check-rojo.png`): el log del step **Test with pytest** con la prueba fallida.
+**57.** 📸 **Evidencia 5** (`05-check-rojo.png`): el log del step **Test with pytest** con la prueba fallida.
 
 Esto es la integración continua: el pull request avisa de que algo se rompe antes de llegar a `main`.
 
-**57.** Arregla el código en `ci-python`: vuelve a poner `a + b`. Commit: `Arregla sumar`.
+**58.** Arregla el código en `ci-python`: vuelve a poner `a + b`. Commit: `Arregla sumar`.
 
-**58.** Sube la evidencia 5 a la carpeta `evidencias` de la rama `ci-python`. Mensaje: `Evidencia de la parte 7`.
+**59.** Sube la evidencia 5 a la carpeta `evidencias` de la rama `ci-python`. Mensaje: `Evidencia de la parte 7`.
 
-**59.** Cuando esté en verde: **Merge pull request** > **Confirm merge** > **Delete branch**.
+**60.** Cuando esté en verde: **Merge pull request** > **Confirm merge** > **Delete branch**.
 
 ---
 
@@ -331,15 +333,15 @@ Esto es la integración continua: el pull request avisa de que algo se rompe ant
 
 Exiges que pasen las pruebas y publicas la calculadora como imagen de Docker con un release.
 
-**60.** En el tablero, mueve **Parte 8** a **In Progress**.
+**61.** En el tablero, mueve **Parte 8** a **In Progress**.
 
-**61.** Exige la comprobación de CI. **Settings** > **Rulesets** > `Proteger main`. Marca **Require status checks to pass** > **Add checks** > escribe `build` y marca **build** (*GitHub Actions*). Abajo del todo, pulsa **Save changes**.
+**62.** Exige la comprobación de CI. **Settings** > **Rulesets** > `Proteger main`. Marca **Require status checks to pass** > **Add checks** > escribe `build` y marca **build** (*GitHub Actions*). Abajo del todo, pulsa **Save changes**.
 
 Desde ahora, un pull request con las pruebas en rojo no se puede fusionar.
 
-**62.** Crea la rama `docker` desde `main`.
+**63.** Crea la rama `docker` desde `main`.
 
-**63.** En `docker`, crea el archivo `Dockerfile`:
+**64.** En `docker`, crea el archivo `Dockerfile`:
 
 ```dockerfile
 FROM python:3.13-slim
@@ -352,7 +354,7 @@ Commit: `Añade el Dockerfile`.
 
 El Dockerfile parte de una imagen con Python (`FROM`), copia la calculadora (`COPY`) y la ejecuta (`CMD`).
 
-**64.** En `docker`: `.github/workflows/publicar-imagen.yml` (ejemplo de la documentación de GitHub).
+**65.** En `docker`: `.github/workflows/publicar-imagen.yml` (ejemplo de la documentación de GitHub).
 
 ```yaml
 name: Publicar la imagen de Docker
@@ -398,15 +400,15 @@ jobs:
 
 Commit: `Añade el workflow que publica la imagen`.
 
-**65.** Abre el pull request de `docker` a `main`. Título: `Publicar la imagen de Docker`. Sin `Closes`.
+**66.** Abre el pull request de `docker` a `main`. Título: `Publicar la imagen de Docker`. Sin `Closes`.
 
 Despliega las comprobaciones (flecha **∨**): las dos **build** llevan **Required**.
 
-**66.** 📸 **Evidencia 6** (`06-check-obligatorio.png`): el cuadro de fusión con la lista desplegada y las dos **build** como **Required**.
+**67.** 📸 **Evidencia 6** (`06-check-obligatorio.png`): el cuadro de fusión con la lista desplegada y las dos **build** como **Required**.
 
-**67.** Cuando esté en verde: **Merge pull request** > **Confirm merge** > **Delete branch**.
+**68.** Cuando esté en verde: **Merge pull request** > **Confirm merge** > **Delete branch**.
 
-**68.** Publica el release. Pestaña **Code** > a la derecha, **Releases** > **Create a new release**.
+**69.** Publica el release. Pestaña **Code** > a la derecha, **Releases** > **Create a new release**.
 - **Tag** > **Select tag**: escribe `v1.0.0` > **Create new tag** > **Create**.
 - **Release title**: `Versión 1.0.0`.
 - Pulsa **Generate release notes**.
@@ -415,42 +417,42 @@ Pulsa **Publish release**.
 
 Un release empaqueta una versión a partir de un tag de Git.
 
-**69.** Pestaña **Actions**: el workflow **Publicar la imagen de Docker** se está ejecutando. Espera a que salga en verde (menos de un minuto).
+**70.** Pestaña **Actions**: el workflow **Publicar la imagen de Docker** se está ejecutando. Espera a que salga en verde (menos de un minuto).
 
-**70.** Permite paquetes públicos en tu organización. Página de la organización > **Settings** > en la barra lateral, **Packages** > en **Package creation**, marca **Public** > **Save**.
+**71.** Permite paquetes públicos en tu organización. Página de la organización > **Settings** > en la barra lateral, **Packages** > en **Package creation**, marca **Public** > **Save**.
 
-**71.** Página de la organización > pestaña **Packages** > `hello-world` (pone **Private**) > abajo a la derecha, **Package settings** > **Danger Zone** > **Change visibility** > **Public**. Escribe `hello-world` para confirmarlo y pulsa **I understand the consequences, change package visibility**.
+**72.** Página de la organización > pestaña **Packages** > `hello-world` (pone **Private**) > abajo a la derecha, **Package settings** > **Danger Zone** > **Change visibility** > **Public**. Escribe `hello-world` para confirmarlo y pulsa **I understand the consequences, change package visibility**.
 
-**72.** 📸 **Evidencia 7** (`07-paquete.png`): la página del paquete (pulsa `hello-world` arriba a la izquierda), con la orden `docker pull ghcr.io/edd-tu_usuario/hello-world:latest` y las versiones `latest` y `v1.0.0`.
+**73.** 📸 **Evidencia 7** (`07-paquete.png`): la página del paquete (pulsa `hello-world` arriba a la izquierda), con la orden `docker pull ghcr.io/edd-tu_usuario/hello-world:latest` y las versiones `latest` y `v1.0.0`.
 
-**73.** Rama `evidencias-parte8` desde `main` > sube `06-check-obligatorio.png` y `07-paquete.png` a `evidencias` > pull request `Evidencias de la parte 8` con `Closes #` > **Parte 8. Release y paquete** > fusiona y borra la rama.
+**74.** Rama `evidencias-parte8` desde `main` > sube `06-check-obligatorio.png` y `07-paquete.png` a `evidencias` > pull request `Evidencias de la parte 8` con `Closes #` > **Parte 8. Release y paquete** > fusiona y borra la rama.
 
 ---
 
 ## Parte 9. Seguridad
 
-**74.** En el tablero, mueve **Parte 9** a **In Progress**.
+**75.** En el tablero, mueve **Parte 9** a **In Progress**.
 
 ### Política de seguridad
 
-**75.** Pestaña **Security and quality** > en la barra lateral, **Security policy** > **Start setup**. GitHub abre un `SECURITY.md` de ejemplo. **Commit changes...** > mensaje `Añade la política de seguridad` > rama nueva `seguridad` > **Propose changes** > **Create pull request**. Fusiónalo y borra la rama.
+**76.** Pestaña **Security and quality** > en la barra lateral, **Security policy** > **Start setup**. GitHub abre un `SECURITY.md` de ejemplo. **Commit changes...** > mensaje `Añade la política de seguridad` > rama nueva `seguridad` > **Propose changes** > **Create pull request**. Fusiónalo y borra la rama.
 
 ### Activar las funciones de seguridad
 
-**76.** **Settings** > en la barra lateral, sección **Security and quality**, **Advanced Security**. Deja así cada interruptor:
+**77.** **Settings** > en la barra lateral, sección **Security and quality**, **Advanced Security**. Deja así cada interruptor:
 - **Dependency graph**: **On**.
 - **Dependabot alerts**: **On**.
 - **Dependabot security updates**: **On**.
 
-**77.** Más abajo, en **Secret Protection**, pulsa **Enable** > **Enable Secret Protection**. Después, pon **Push protection** en **On**.
+**78.** Más abajo, en **Secret Protection**, pulsa **Enable** > **Enable Secret Protection**. Después, pon **Push protection** en **On**.
 
-**78.** En **CodeQL analysis**, pulsa **Set up** > **Default**. En la ventana verás los lenguajes **GitHub Actions** y **Python**. Pulsa **Enable CodeQL**.
+**79.** En **CodeQL analysis**, pulsa **Set up** > **Default**. En la ventana verás los lenguajes **GitHub Actions** y **Python**. Pulsa **Enable CodeQL**.
 
 La primera vez, CodeQL tarda unos minutos.
 
 ### Dependabot
 
-**79.** Rama `dependencias` desde `main` > edita `requirements.txt` y deja:
+**80.** Rama `dependencias` desde `main` > edita `requirements.txt` y deja:
 
 ```
 pytest==9.2.0
@@ -461,19 +463,19 @@ Commit: `Añade requests`. Pull request `Añade requests` > fusiónalo cuando es
 
 La versión 2.31.0 de `requests` es antigua a propósito: tiene vulnerabilidades conocidas.
 
-**80.** Espera un par de minutos y abre **Security and quality** > **Dependabot** > **Vulnerabilities**.
+**81.** Espera un par de minutos y abre **Security and quality** > **Dependabot** > **Vulnerabilities**.
 
 Tres alertas de `requests` (**Moderate**), en `requirements.txt`.
 
-**81.** 📸 **Evidencia 8** (`08-dependabot.png`): la lista de alertas de Dependabot.
+**82.** 📸 **Evidencia 8** (`08-dependabot.png`): la lista de alertas de Dependabot.
 
-**82.** Pestaña **Pull requests**: Dependabot ha abierto `Bump requests from 2.31.0 to …`, con las etiquetas `dependencies` y `python`. Ábrelo, espera a que esté en verde, fusiónalo y borra la rama.
+**83.** Pestaña **Pull requests**: Dependabot ha abierto `Bump requests from 2.31.0 to …`, con las etiquetas `dependencies` y `python`. Ábrelo, espera a que esté en verde, fusiónalo y borra la rama.
 
 ### Secret scanning
 
-**83.** Crea un token de prueba sin permisos. Foto de perfil > **Settings** > **Developer settings** > **Personal access tokens** > **Fine-grained tokens** > **Generate new token**. Nombre: `prueba-push-protection`. **Expiration**: **1 day**. **Repository access**: **Public repositories**. No añadas permisos. Pulsa **Generate token** y copia el token.
+**84.** Crea un token de prueba sin permisos. Foto de perfil > **Settings** > **Developer settings** > **Personal access tokens** > **Fine-grained tokens** > **Generate new token**. Nombre: `prueba-push-protection`. **Expiration**: **1 day**. **Repository access**: **Public repositories**. No añadas permisos. Pulsa **Generate token** y copia el token.
 
-**84.** En el repositorio, rama `main` > **Add file > Create new file**. Nombre: `config.py`. Contenido, con tu token entre las comillas:
+**85.** En el repositorio, rama `main` > **Add file > Create new file**. Nombre: `config.py`. Contenido, con tu token entre las comillas:
 
 ```python
 TOKEN = "pega_aquí_tu_token"
@@ -483,23 +485,23 @@ TOKEN = "pega_aquí_tu_token"
 
 GitHub bloquea el commit: *Secret scanning found a GitHub Personal Access Token secret on line 1.*
 
-**85.** 📸 **Evidencia 9** (`09-secreto-bloqueado.png`): el cuadro **Secret scanning**. **No marques ningún motivo ni pulses Allow Secret.**
+**86.** 📸 **Evidencia 9** (`09-secreto-bloqueado.png`): el cuadro **Secret scanning**. **No marques ningún motivo ni pulses Allow Secret.**
 
-**86.** Pulsa **Cancel** y sal sin guardar: **Cancel changes**.
+**87.** Pulsa **Cancel** y sal sin guardar: **Cancel changes**.
 
-**87.** Borra el token: **Settings** > **Developer settings** > **Personal access tokens** > **Fine-grained tokens** > `prueba-push-protection` > **Delete**.
+**88.** Borra el token: **Settings** > **Developer settings** > **Personal access tokens** > **Fine-grained tokens** > `prueba-push-protection` > **Delete**.
 
 Si un secreto llega a publicarse, borrarlo con un commit no basta: hay que revocarlo.
 
 ### Code scanning
 
-**88.** **Security and quality** > **Code scanning**.
+**89.** **Security and quality** > **Code scanning**.
 
 Una alerta: **Workflow does not contain permissions** (**Medium**), en `.github/workflows/python-app.yml`. Si no sale, espera a que termine **CodeQL** en la pestaña **Actions**.
 
-**89.** 📸 **Evidencia 10** (`10-codeql.png`): la lista de alertas de code scanning.
+**90.** 📸 **Evidencia 10** (`10-codeql.png`): la lista de alertas de code scanning.
 
-**90.** Abre la alerta: el workflow de CI no limita los permisos del `GITHUB_TOKEN`. Corrígelo a mano, sin **Generate fix**: rama `permisos` desde `main` > edita `.github/workflows/python-app.yml` y añade debajo de `on: [push, pull_request]`, sin espacios al principio:
+**91.** Abre la alerta: el workflow de CI no limita los permisos del `GITHUB_TOKEN`. Corrígelo a mano, sin **Generate fix**: rama `permisos` desde `main` > edita `.github/workflows/python-app.yml` y añade debajo de `on: [push, pull_request]`, sin espacios al principio:
 
 ```yaml
 # El GITHUB_TOKEN solo puede leer el código
@@ -511,21 +513,21 @@ Commit: `Limita los permisos del workflow`. Pull request `Limita los permisos de
 
 Al corregir el código, GitHub cierra la alerta sola.
 
-**91.** Espera a que termine **CodeQL** en `main` (pestaña **Actions**) y vuelve a **Code scanning** > **Closed**.
+**92.** Espera a que termine **CodeQL** en `main` (pestaña **Actions**) y vuelve a **Code scanning** > **Closed**.
 
-**92.** 📸 **Evidencia 11** (`11-codeql-cerrada.png`): la alerta cerrada (**Fixed**).
+**93.** 📸 **Evidencia 11** (`11-codeql-cerrada.png`): la alerta cerrada (**Fixed**).
 
-**93.** 📸 **Evidencia 12** (`12-dependabot-cerradas.png`): **Dependabot** > **Vulnerabilities** > **Closed**, con las alertas de `requests` cerradas.
+**94.** 📸 **Evidencia 12** (`12-dependabot-cerradas.png`): **Dependabot** > **Vulnerabilities** > **Closed**, con las alertas de `requests` cerradas.
 
-**94.** Rama `evidencias-parte9` > sube las evidencias 8 a 12 > pull request `Evidencias de la parte 9` con `Closes #` > **Parte 9. Seguridad** > fusiona y borra la rama.
+**95.** Rama `evidencias-parte9` > sube las evidencias 8 a 12 > pull request `Evidencias de la parte 9` con `Closes #` > **Parte 9. Seguridad** > fusiona y borra la rama.
 
 ---
 
 ## Parte 10. Entrega
 
-**95.** En el tablero, mueve **Parte 10** a **In Progress**.
+**96.** En el tablero, mueve **Parte 10** a **In Progress**.
 
-**96.** Rama `entrega` > edita `README.md` y añade al final (cambia `TU_USUARIO`, en minúsculas):
+**97.** Rama `entrega` > edita `README.md` y añade al final (cambia `TU_USUARIO`, en minúsculas):
 
 ```markdown
 ## Entrega
@@ -539,9 +541,9 @@ Al corregir el código, GitHub cierra la alerta sola.
 
 Commit: `Añade la entrega al README`.
 
-**97.** Pull request `Entrega` con `Closes #` > **Parte 10. Entrega** > fusiona > borra la rama.
+**98.** Pull request `Entrega` con `Closes #` > **Parte 10. Entrega** > fusiona > borra la rama.
 
-**98.** Comprueba, antes de entregar:
+**99.** Comprueba, antes de entregar:
 - En el tablero, las diez tarjetas están en **Done**.
 - La pestaña **Issues** no tiene ninguna abierta.
 - La carpeta `evidencias` tiene las 12 capturas.
@@ -564,8 +566,8 @@ No cambies nada del repositorio, del tablero ni de la organización hasta tener 
 | He subido una evidencia a la rama equivocada | Súbela otra vez a la rama del pull request que toca. La copia de más no molesta. |
 | No sale ninguna comprobación en el pull request | El workflow tiene que estar en `.github/workflows/` y el YAML, con los espacios exactos. Compáralo línea a línea con el guion. |
 | **Merge pull request** sale en gris | Espera a que las comprobaciones estén en verde. Si alguna está en rojo, abre **Details** y corrige el error en la rama. |
-| No sale **Public** al cambiar la visibilidad del paquete | Te falta el paso 70: permitir paquetes públicos en la organización. |
-| No salen alertas de Dependabot | Comprueba el paso 76, que el pull request de `requests` esté fusionado en `main` y espera unos minutos. |
-| No sale la alerta de code scanning | Espera a que termine **CodeQL** en **Actions**. Si no aparece, revisa el paso 78. |
+| No sale **Public** al cambiar la visibilidad del paquete | Te falta el paso 71: permitir paquetes públicos en la organización. |
+| No salen alertas de Dependabot | Comprueba el paso 77, que el pull request de `requests` esté fusionado en `main` y espera unos minutos. |
+| No sale la alerta de code scanning | Espera a que termine **CodeQL** en **Actions**. Si no aparece, revisa el paso 79. |
 | Una issue no se ha cerrado sola | El pull request no tenía `Closes #N`. Ciérrala a mano con un comentario que enlace el pull request (`#número`). |
-| GitHub no bloquea el token | Comprueba que **Push protection** está en **On** (paso 77). |
+| GitHub no bloquea el token | Comprueba que **Push protection** está en **On** (paso 78). |
