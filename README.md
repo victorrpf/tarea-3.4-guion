@@ -13,6 +13,8 @@ Es una práctica individual con 10 partes y hay que hacerlas todas, en orden. Pu
 - Al empezar cada parte, mueve su tarjeta del tablero a **In Progress**; al terminarla, pasa sola a **Done**.
 - Hay **12 evidencias** (📸): capturas de pantalla completa, con la barra de direcciones y la fecha y hora de Windows. Ponles el nombre que indica el paso; las subirás a la carpeta `evidencias`.
 - El repositorio es **público**: antes de cada captura, cierra lo que no quieras enseñar.
+- Se corrige el historial de GitHub (commits, pull requests, issues, Actions y fechas), no solo el resultado: cada paso deja rastro.
+- No borres ni vuelvas a crear el repositorio, la organización, issues ni pull requests, y fusiona siempre con **Merge pull request**. Si te atascas o te equivocas, escribe al profesor con el número de paso y el enlace de tu repositorio.
 
 ---
 
