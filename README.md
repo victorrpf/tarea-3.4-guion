@@ -2,7 +2,7 @@
 
 En esta tarea montas un proyecto completo en GitHub **sin salir del navegador**, con lo visto en las UD3.1, UD3.2 y UD3.3: una organización con su tablero de Projects, un repositorio con README y licencia, el GitHub flow con pull requests y sugerencias, una rama protegida, un debate, integración continua con GitHub Actions, un release que publica un paquete y las funciones de seguridad de GitHub.
 
-Sigue el guion en orden, sin saltarte ningún paso. Puedes parar al final de cualquier parte y seguir otro día. En total, unas 4 horas.
+Es una práctica individual con 10 partes y hay que hacerlas todas. Sigue el guion en orden, sin saltarte ningún paso. Puedes repartirla en varios días: al terminar una parte, sigue otro día por la siguiente.
 
 ## ⚠️ Antes de empezar
 
