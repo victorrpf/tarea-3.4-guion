@@ -18,7 +18,7 @@ Es una práctica individual con 10 partes y hay que hacerlas todas. Sigue el gui
 
 ---
 
-## Parte 1. Tu organización (10 min)
+## Parte 1. Tu organización
 
 **1.** Arriba a la derecha, pulsa tu foto de perfil > **Settings**. En la barra lateral, sección **Access**, pulsa **Organizations** > **New organization**.
 
@@ -51,7 +51,7 @@ Con **Read**, el profesor puede ver tus repositorios, pero no cambiar nada.
 
 ---
 
-## Parte 2. El tablero de la tarea (15 min)
+## Parte 2. El tablero de la tarea
 
 **9.** En la página de tu organización, pestaña **Projects** > **New project**. En la ventana **Create project**, elige **Board** (en **Start from scratch**).
 
@@ -88,7 +88,7 @@ Son borradores (*draft issues*): ideas apuntadas en el proyecto que todavía no 
 
 ---
 
-## Parte 3. El repositorio (15 min)
+## Parte 3. El repositorio
 
 **15.** En la página de tu organización, pestaña **Repositories** > **New repository**. Rellena:
 - **Owner**: `edd-TU_USUARIO`.
@@ -123,7 +123,7 @@ Las estrellas guardan los repositorios que te interesan para encontrarlos despu�
 
 ---
 
-## Parte 4. Hola mundo y pull request (25 min)
+## Parte 4. Hola mundo y pull request
 
 Recorres el GitHub flow del tutorial [Hola mundo](https://docs.github.com/es/get-started/using-github/hello-world): rama, commits, pull request, revisión, fusión y borrado de la rama.
 
@@ -197,7 +197,7 @@ El pull request pone **Merged**. Las issues de las partes 3 y 4 están cerradas 
 
 ---
 
-## Parte 5. Una rama protegida (15 min)
+## Parte 5. Una rama protegida
 
 **33.** En el tablero, mueve **Parte 5** a **In Progress**.
 
@@ -239,7 +239,7 @@ El cuadro se llama ahora **Propose changes** y avisa: *You can't commit to main 
 
 ---
 
-## Parte 6. Un debate (10 min)
+## Parte 6. Un debate
 
 Como trabajas solo, haces de dos personas con tu misma cuenta: una pregunta y otra responde.
 
@@ -273,7 +273,7 @@ La pregunta pasa de **Unanswered** a **Answered by TU_USUARIO** y la respuesta s
 
 ---
 
-## Parte 7. Integración continua (25 min)
+## Parte 7. Integración continua
 
 Añades el código de la calculadora y un workflow que ejecuta sus pruebas con pytest en cada push y en cada pull request ([Integración continua](https://docs.github.com/es/actions/get-started/continuous-integration)).
 
@@ -363,7 +363,7 @@ Esto es la integración continua: cada push ejecuta las pruebas, y el pull reque
 
 ---
 
-## Parte 8. Release y paquete (25 min)
+## Parte 8. Release y paquete
 
 Exiges que pasen las pruebas antes de fusionar y publicas la primera versión: un release que lanza un workflow y publica la calculadora como imagen de Docker en GitHub Packages (despliegue continuo).
 
@@ -467,7 +467,7 @@ Un release empaqueta una versión a partir de un tag de Git. GitHub le añade el
 
 ---
 
-## Parte 9. Seguridad (40 min)
+## Parte 9. Seguridad
 
 **74.** En el tablero, mueve **Parte 9** a **In Progress**.
 
@@ -569,7 +569,7 @@ Al corregir el código que desencadenó la alerta, GitHub la cierra sola ([Anál
 
 ---
 
-## Parte 10. Entrega (10 min)
+## Parte 10. Entrega
 
 **95.** En el tablero, mueve **Parte 10** a **In Progress**.
 
