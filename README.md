@@ -167,7 +167,7 @@ En tu propio pull request puedes sugerir cambios, pero no aprobarlo.
 
 **33.** Fusiona. Pestaña **Conversation** (en la vista **Overview**, está en **Merge status**) > **Merge pull request** > **Confirm merge**.
 
-**34.** Pulsa **Delete branch**.
+**34.** Espera a que termine la fusión (arriba, junto al título, sale **Merged**) y pulsa **Delete branch** para borrar la rama `readme-edits`.
 
 Las issues de las partes 3 y 4 se cierran y pasan a **Done**.
 
@@ -209,7 +209,7 @@ GitHub avisa: *You can't commit to main because it is a protected branch*.
 
 **41.** Sube la evidencia 4 a esta rama: selector de ramas > `normas` > carpeta `evidencias` > **Add file > Upload files** > `04-rama-protegida.png`. Mensaje `Evidencia de la parte 5`, en la rama `normas`.
 
-**42.** En el pull request: **Merge pull request** > **Confirm merge** > **Delete branch**.
+**42.** En el pull request: **Merge pull request** > **Confirm merge**. Espera a que termine la fusión (arriba, junto al título, sale **Merged**) y pulsa **Delete branch** para borrar la rama `normas`.
 
 ---
 
@@ -329,7 +329,7 @@ Esto es la integración continua: el pull request avisa de que algo se rompe ant
 
 **60.** Sube la evidencia 5 a la carpeta `evidencias` de la rama `ci-python`. Mensaje: `Evidencia de la parte 7`.
 
-**61.** Cuando esté en verde: **Merge pull request** > **Confirm merge** > **Delete branch**.
+**61.** Cuando esté en verde: **Merge pull request** > **Confirm merge**. Espera a que termine la fusión (arriba, junto al título, sale **Merged**) y pulsa **Delete branch** para borrar la rama `ci-python`.
 
 ---
 
@@ -410,7 +410,7 @@ Despliega las comprobaciones (flecha **∨**): las dos **build** llevan **Requir
 
 **68.** 📸 **Evidencia 6** (`06-check-obligatorio.png`): el cuadro de fusión con la lista desplegada y las dos **build** como **Required**.
 
-**69.** Cuando esté en verde: **Merge pull request** > **Confirm merge** > **Delete branch**.
+**69.** Cuando esté en verde: **Merge pull request** > **Confirm merge**. Espera a que termine la fusión (arriba, junto al título, sale **Merged**) y pulsa **Delete branch** para borrar la rama `docker`.
 
 **70.** Publica el release. Pestaña **Code** > a la derecha, **Releases** > **Create a new release**.
 - **Tag** > **Select tag**: escribe `v1.0.0` > **Create new tag** > **Create**.
@@ -429,7 +429,7 @@ Un release empaqueta una versión a partir de un tag de Git.
 
 **74.** 📸 **Evidencia 7** (`07-paquete.png`): la página del paquete (pulsa `hello-world` arriba a la izquierda), con la orden `docker pull ghcr.io/edd-tu_usuario/hello-world:latest` y las versiones `latest` y `v1.0.0`.
 
-**75.** Rama `evidencias-parte8` desde `main` > sube `06-check-obligatorio.png` y `07-paquete.png` a `evidencias` > pull request `Evidencias de la parte 8` con `Closes #` en la descripción > **Parte 8. Release y paquete** > fusiona y borra la rama.
+**75.** Rama `evidencias-parte8` desde `main` > sube `06-check-obligatorio.png` y `07-paquete.png` a `evidencias` > pull request `Evidencias de la parte 8` con `Closes #` en la descripción > **Parte 8. Release y paquete** > fusiona. Espera a que termine la fusión (arriba, junto al título, sale **Merged**) y pulsa **Delete branch** para borrar la rama `evidencias-parte8`.
 
 ---
 
@@ -439,7 +439,7 @@ Un release empaqueta una versión a partir de un tag de Git.
 
 ### Política de seguridad
 
-**77.** Pestaña **Security and quality** > en la barra lateral, **Security policy** > **Start setup**. GitHub abre un `SECURITY.md` de ejemplo. **Commit changes...** > mensaje `Añade la política de seguridad` > rama nueva `seguridad` > **Propose changes** > **Create pull request**. Fusiónalo y borra la rama.
+**77.** Pestaña **Security and quality** > en la barra lateral, **Security policy** > **Start setup**. GitHub abre un `SECURITY.md` de ejemplo. **Commit changes...** > mensaje `Añade la política de seguridad` > rama nueva `seguridad` > **Propose changes** > **Create pull request**. Fusiónalo. Espera a que termine la fusión (arriba, junto al título, sale **Merged**) y pulsa **Delete branch** para borrar la rama `seguridad`.
 
 ### Activar las funciones de seguridad
 
@@ -463,7 +463,7 @@ pytest==9.2.0
 requests==2.31.0
 ```
 
-Commit: `Añade requests`. Pull request `Añade requests` > fusiónalo cuando esté en verde > borra la rama.
+Commit: `Añade requests`. Pull request `Añade requests` > fusiónalo cuando esté en verde. Espera a que termine la fusión (arriba, junto al título, sale **Merged**) y pulsa **Delete branch** para borrar la rama `dependencias`.
 
 La versión 2.31.0 de `requests` es antigua a propósito: tiene vulnerabilidades conocidas.
 
@@ -473,7 +473,7 @@ Tres alertas de `requests` (**Moderate**), en `requirements.txt`.
 
 **83.** 📸 **Evidencia 8** (`08-dependabot.png`): la lista de alertas de Dependabot.
 
-**84.** Pestaña **Pull requests**: Dependabot ha abierto `Bump requests from 2.31.0 to …`, con las etiquetas `dependencies` y `python`. Ábrelo, espera a que esté en verde, fusiónalo y borra la rama.
+**84.** Pestaña **Pull requests**: Dependabot ha abierto `Bump requests from 2.31.0 to …`, con las etiquetas `dependencies` y `python`. Ábrelo y fusiónalo cuando esté en verde. Espera a que termine la fusión (arriba, junto al título, sale **Merged**) y pulsa **Delete branch** para borrar la rama `dependabot/pip/requests-…`.
 
 ### Secret scanning
 
@@ -513,7 +513,7 @@ permissions:
   contents: read
 ```
 
-Commit: `Limita los permisos del workflow`. Pull request `Limita los permisos del workflow` > fusiona cuando esté en verde > borra la rama.
+Commit: `Limita los permisos del workflow`. Pull request `Limita los permisos del workflow` > fusiona cuando esté en verde. Espera a que termine la fusión (arriba, junto al título, sale **Merged**) y pulsa **Delete branch** para borrar la rama `permisos`.
 
 Al corregir el código, GitHub cierra la alerta sola.
 
@@ -523,7 +523,7 @@ Al corregir el código, GitHub cierra la alerta sola.
 
 **95.** 📸 **Evidencia 12** (`12-dependabot-cerradas.png`): **Dependabot** > **Vulnerabilities** > **Closed**, con las alertas de `requests` cerradas.
 
-**96.** Rama `evidencias-parte9` > sube las evidencias 8 a 12 > pull request `Evidencias de la parte 9` con `Closes #` en la descripción > **Parte 9. Seguridad** > fusiona y borra la rama.
+**96.** Rama `evidencias-parte9` > sube las evidencias 8 a 12 > pull request `Evidencias de la parte 9` con `Closes #` en la descripción > **Parte 9. Seguridad** > fusiona. Espera a que termine la fusión (arriba, junto al título, sale **Merged**) y pulsa **Delete branch** para borrar la rama `evidencias-parte9`.
 
 ---
 
@@ -545,7 +545,7 @@ Al corregir el código, GitHub cierra la alerta sola.
 
 Commit: `Añade la entrega al README`.
 
-**99.** Pull request `Entrega` con `Closes #` en la descripción > **Parte 10. Entrega** > fusiona > borra la rama.
+**99.** Pull request `Entrega` con `Closes #` en la descripción > **Parte 10. Entrega** > fusiona. Espera a que termine la fusión (arriba, junto al título, sale **Merged**) y pulsa **Delete branch** para borrar la rama `entrega`.
 
 **100.** Comprueba, antes de entregar:
 - En el tablero, las diez tarjetas están en **Done**.
