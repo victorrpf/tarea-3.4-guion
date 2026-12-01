@@ -145,7 +145,7 @@ Escribe solo tu nombre, sin apellidos.
 
 Commit: `Crea la carpeta de evidencias`, en la rama `readme-edits`.
 
-**28.** Sube tus tres primeras evidencias. Entra en la carpeta `evidencias` (rama `readme-edits`) > **Add file > Upload files** > arrastra `01-invitacion.png`, `02-permiso-base.png` y `03-estrellas.png`. Mensaje: `Evidencias de las partes 1 a 3`, en la rama `readme-edits` > **Commit changes**.
+**28.** Sube tus tres primeras evidencias. Entra en la carpeta `evidencias` (rama `readme-edits`) > **Add file > Upload files** > arrastra `01-invitacion.png`, `02-permiso-base.png` y `03-estrellas.png`. Mensaje: `Evidencias de las partes 1 a 3`, en la rama `readme-edits` > **Commit changes**. (Si la subes a otra rama, vuelve a subirla a `readme-edits`: la copia de más no molesta.)
 
 **29.** Pulsa **Compare & pull request**, que sale arriba. Título: `Hola mundo: README y estrellas`. En la descripción, escribe `Closes #` y elige en la lista **Parte 3. Repositorio**. En otra línea, lo mismo con **Parte 4. Hola mundo y pull request**. Pulsa **Create pull request**.
 
@@ -169,7 +169,7 @@ En tu propio pull request puedes sugerir cambios, pero no aprobarlo.
 
 **34.** Espera a que termine la fusión (arriba, junto al título, sale **Merged**) y pulsa **Delete branch** para borrar la rama `readme-edits`.
 
-Las issues de las partes 3 y 4 se cierran y pasan a **Done**.
+Las issues de las partes 3 y 4 se cierran y pasan a **Done**. (Si alguna sigue abierta, al pull request le faltaba `Closes #N` en la descripción: ciérrala a mano con un comentario que enlace el pull request, `#número`.)
 
 ---
 
@@ -207,7 +207,7 @@ GitHub avisa: *You can't commit to main because it is a protected branch*.
 
 **40.** Haz el commit en una rama nueva. Mensaje `Añade las normas del repositorio` (borra la descripción). GitHub propone una rama nueva llamada `TU_USUARIO-patch-1`: cambia ese nombre por `normas` > **Propose changes**. En la página siguiente, título `Normas del repositorio`, descripción `Closes #` > **Parte 5. Rama protegida** > **Create pull request**.
 
-**41.** Sube la evidencia 4 a esta rama: selector de ramas > `normas` > carpeta `evidencias` > **Add file > Upload files** > `04-rama-protegida.png`. Mensaje `Evidencia de la parte 5`, en la rama `normas`.
+**41.** Sube la evidencia 4 a esta rama: selector de ramas > `normas` > carpeta `evidencias` > **Add file > Upload files** > `04-rama-protegida.png`. Mensaje `Evidencia de la parte 5`, en la rama `normas`. (Si la subes a otra rama, vuelve a subirla a `normas`: la copia de más no molesta.)
 
 **42.** En el pull request: **Merge pull request** > **Confirm merge**. Espera a que termine la fusión (arriba, junto al título, sale **Merged**) y pulsa **Delete branch** para borrar la rama `normas`.
 
@@ -262,7 +262,7 @@ if __name__ == "__main__":
     print("2 + 3 =", sumar(2, 3))
 ```
 
-Commit: `Añade la calculadora`, en la rama `ci-python`.
+Commit: `Añade la calculadora`, en la rama `ci-python`. (Si sale *You can't commit to main because it is a protected branch*, estás en `main`: cancela, elige `ci-python` en el selector de ramas y vuelve a crear el archivo.)
 
 **52.** En la rama `ci-python`, crea otro archivo en la raíz del repositorio: `test_calculadora.py`.
 
@@ -313,7 +313,7 @@ Commit: `Añade el workflow de CI`.
 
 **55.** Abre el pull request de la rama `ci-python` a `main`. Título: `Integración continua con pytest`. Descripción: `Closes #` > **Parte 7. Integración continua**. **Create pull request**.
 
-Salen dos comprobaciones **build**: primero en amarillo y, en un minuto, en verde (**All checks have passed**).
+Salen dos comprobaciones **build**: primero en amarillo y, en un minuto, en verde (**All checks have passed**). (Si no sale ninguna, el workflow no está en `.github/workflows/` o el YAML tiene mal algún espacio: compáralo línea a línea con el del paso 54 y corrígelo en la rama `ci-python`.)
 
 **56.** Rompe el código a propósito, en la rama `ci-python`: edita `calculadora.py` y cambia `a + b` por `a - b`. Commit: `Rompe sumar a propósito`.
 
@@ -327,7 +327,7 @@ Esto es la integración continua: el pull request avisa de que algo se rompe ant
 
 **59.** Arregla el código en la rama `ci-python`: vuelve a poner `a + b`. Commit: `Arregla sumar`.
 
-**60.** Sube la evidencia 5 a la carpeta `evidencias` de la rama `ci-python`. Mensaje: `Evidencia de la parte 7`.
+**60.** Sube la evidencia 5 a la carpeta `evidencias` de la rama `ci-python`. Mensaje: `Evidencia de la parte 7`. (Si la subes a otra rama, vuelve a subirla a `ci-python`: la copia de más no molesta.)
 
 **61.** Cuando esté en verde: **Merge pull request** > **Confirm merge**. Espera a que termine la fusión (arriba, junto al título, sale **Merged**) y pulsa **Delete branch** para borrar la rama `ci-python`.
 
@@ -410,7 +410,7 @@ Despliega las comprobaciones (flecha **∨**): las dos **build** llevan **Requir
 
 **68.** 📸 **Evidencia 6** (`06-check-obligatorio.png`): el cuadro de fusión con la lista desplegada y las dos **build** como **Required**.
 
-**69.** Cuando esté en verde: **Merge pull request** > **Confirm merge**. Espera a que termine la fusión (arriba, junto al título, sale **Merged**) y pulsa **Delete branch** para borrar la rama `docker`.
+**69.** Cuando esté en verde: **Merge pull request** > **Confirm merge**. Espera a que termine la fusión (arriba, junto al título, sale **Merged**) y pulsa **Delete branch** para borrar la rama `docker`. (Mientras no esté en verde, **Merge pull request** sale en gris. Si alguna comprobación sale en rojo, abre **Details** y corrige el error en la rama `docker`.)
 
 **70.** Publica el release. Pestaña **Code** > a la derecha, **Releases** > **Create a new release**.
 - **Tag** > **Select tag**: escribe `v1.0.0` > **Create new tag** > **Create**.
@@ -423,9 +423,9 @@ Un release empaqueta una versión a partir de un tag de Git.
 
 **71.** Pestaña **Actions**: el workflow **Publicar la imagen de Docker** se está ejecutando. Espera a que salga en verde (menos de un minuto).
 
-**72.** Permite paquetes públicos en tu organización. Página de la organización > **Settings** > en la barra lateral, **Packages** > en **Package creation**, marca **Public** > **Save**.
+**72.** Permite paquetes públicos en tu organización. Página de la organización > **Settings** > en la barra lateral, **Packages** > en **Package creation**, marca **Public** > **Save**. Sin este paso, en el 73 no te saldrá **Public**.
 
-**73.** Página de la organización > pestaña **Packages** > `hello-world` (pone **Private**) > abajo a la derecha, **Package settings** > **Danger Zone** > **Change visibility** > **Public**. Escribe `hello-world` para confirmarlo y pulsa **I understand the consequences, change package visibility**.
+**73.** Página de la organización > pestaña **Packages** > `hello-world` (pone **Private**) > abajo a la derecha, **Package settings** > **Danger Zone** > **Change visibility** > **Public**. Escribe `hello-world` para confirmarlo y pulsa **I understand the consequences, change package visibility**. (Si no sale **Public**, te falta el paso 72.)
 
 **74.** 📸 **Evidencia 7** (`07-paquete.png`): la página del paquete (pulsa `hello-world` arriba a la izquierda), con la orden `docker pull ghcr.io/edd-tu_usuario/hello-world:latest` y las versiones `latest` y `v1.0.0`.
 
@@ -469,7 +469,7 @@ La versión 2.31.0 de `requests` es antigua a propósito: tiene vulnerabilidades
 
 **82.** Espera un par de minutos y abre **Security and quality** > **Dependabot** > **Vulnerabilities**.
 
-Tres alertas de `requests` (**Moderate**), en `requirements.txt`.
+Tres alertas de `requests` (**Moderate**), en `requirements.txt`. (Si no sale ninguna, comprueba que en el paso 78 dejaste **Dependabot alerts** en **On** y que el pull request `Añade requests` está fusionado en `main`, y espera unos minutos.)
 
 **83.** 📸 **Evidencia 8** (`08-dependabot.png`): la lista de alertas de Dependabot.
 
@@ -487,7 +487,7 @@ TOKEN = "pega_aquí_tu_token"
 
 **Commit changes...** > rama nueva `secreto` > **Propose changes**.
 
-GitHub bloquea el commit: *Secret scanning found a GitHub Personal Access Token secret on line 1.*
+GitHub bloquea el commit: *Secret scanning found a GitHub Personal Access Token secret on line 1.* (Si no lo bloquea, **Push protection** no estaba en **On**: borra el token como en el paso 89, actívala como en el paso 79 y repite desde el paso 85.)
 
 **87.** 📸 **Evidencia 9** (`09-secreto-bloqueado.png`): el cuadro **Secret scanning**. **No marques ningún motivo ni pulses Allow Secret.**
 
@@ -501,7 +501,7 @@ Si un secreto llega a publicarse, borrarlo con un commit no basta: hay que revoc
 
 **90.** **Security and quality** > **Code scanning**.
 
-Una alerta: **Workflow does not contain permissions** (**Medium**), en `.github/workflows/python-app.yml`. Si no sale, espera a que termine **CodeQL** en la pestaña **Actions**.
+Una alerta: **Workflow does not contain permissions** (**Medium**), en `.github/workflows/python-app.yml`. Si no sale, espera a que termine **CodeQL** en la pestaña **Actions**; si sigue sin salir, revisa el paso 80.
 
 **91.** 📸 **Evidencia 10** (`10-codeql.png`): la lista de alertas de code scanning.
 
@@ -549,7 +549,7 @@ Commit: `Añade la entrega al README`.
 
 **100.** Comprueba, antes de entregar:
 - En el tablero, las diez tarjetas están en **Done**.
-- La pestaña **Issues** no tiene ninguna abierta.
+- La pestaña **Issues** no tiene ninguna abierta. (Si queda alguna, a su pull request le faltaba `Closes #N`: ciérrala a mano con un comentario que enlace el pull request, `#número`.)
 - La carpeta `evidencias` tiene las 12 capturas.
 - La insignia del README pone **passing** y los tres enlaces funcionan.
 
@@ -560,18 +560,3 @@ Commit: `Añade la entrega al README`.
 En Aules, el enlace de tu repositorio: `https://github.com/edd-TU_USUARIO/hello-world`.
 
 No cambies nada del repositorio, del tablero ni de la organización hasta tener la nota.
-
-## 🆘 Si algo no sale
-
-| Síntoma | Solución |
-|---|---|
-| Al crear una tarjeta, GitHub pide un repositorio | Has pulsado **Intro**. Pulsa **Esc** y crea la tarjeta con **Ctrl + Intro**. |
-| *You can't commit to main because it is a protected branch* | Es la rama protegida (Parte 5): haz el commit en una rama nueva y abre un pull request. |
-| He subido una evidencia a la rama equivocada | Súbela otra vez a la rama del pull request que toca. La copia de más no molesta. |
-| No sale ninguna comprobación en el pull request | El workflow tiene que estar en `.github/workflows/` y el YAML, con los espacios exactos. Compáralo línea a línea con el guion. |
-| **Merge pull request** sale en gris | Espera a que las comprobaciones estén en verde. Si alguna está en rojo, abre **Details** y corrige el error en la rama. |
-| No sale **Public** al cambiar la visibilidad del paquete | Te falta el paso 72: permitir paquetes públicos en la organización. |
-| No salen alertas de Dependabot | Comprueba el paso 78, que el pull request de `requests` esté fusionado en `main` y espera unos minutos. |
-| No sale la alerta de code scanning | Espera a que termine **CodeQL** en **Actions**. Si no aparece, revisa el paso 80. |
-| Una issue no se ha cerrado sola | El pull request no tenía `Closes #N` en la descripción. Ciérrala a mano con un comentario que enlace el pull request (`#número`). |
-| GitHub no bloquea el token | Comprueba que **Push protection** está en **On** (paso 79). |
