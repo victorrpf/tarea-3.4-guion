@@ -97,7 +97,7 @@ Tiene que ser público: con GitHub Free, las ramas protegidas y la seguridad sol
 
 **18.** Convierte las tarjetas de las partes 3 a 10 en issues. En el tablero, pulsa la tarjeta **Parte 3. Repositorio**; en el panel que se abre, **Convert to issue** > `hello-world`. Repite con las partes 4 a 10, en orden.
 
-Al fusionar un pull request que diga `Closes #N`, GitHub cierra la issue `#N` y el tablero la pasa a **Done**.
+Al fusionar un pull request que lleve `Closes #N` en la **descripción** (el cuadro grande debajo del título), GitHub cierra la issue `#N` y el tablero la pasa a **Done**.
 
 **19.** En el buscador de arriba, busca `language:python stars:>50000` (repositorios de Python con más de 50 000 estrellas). Entra en uno que te interese y pulsa **Star**.
 
@@ -427,7 +427,7 @@ Un release empaqueta una versión a partir de un tag de Git.
 
 **73.** 📸 **Evidencia 7** (`07-paquete.png`): la página del paquete (pulsa `hello-world` arriba a la izquierda), con la orden `docker pull ghcr.io/edd-tu_usuario/hello-world:latest` y las versiones `latest` y `v1.0.0`.
 
-**74.** Rama `evidencias-parte8` desde `main` > sube `06-check-obligatorio.png` y `07-paquete.png` a `evidencias` > pull request `Evidencias de la parte 8` con `Closes #` > **Parte 8. Release y paquete** > fusiona y borra la rama.
+**74.** Rama `evidencias-parte8` desde `main` > sube `06-check-obligatorio.png` y `07-paquete.png` a `evidencias` > pull request `Evidencias de la parte 8` con `Closes #` en la descripción > **Parte 8. Release y paquete** > fusiona y borra la rama.
 
 ---
 
@@ -521,7 +521,7 @@ Al corregir el código, GitHub cierra la alerta sola.
 
 **94.** 📸 **Evidencia 12** (`12-dependabot-cerradas.png`): **Dependabot** > **Vulnerabilities** > **Closed**, con las alertas de `requests` cerradas.
 
-**95.** Rama `evidencias-parte9` > sube las evidencias 8 a 12 > pull request `Evidencias de la parte 9` con `Closes #` > **Parte 9. Seguridad** > fusiona y borra la rama.
+**95.** Rama `evidencias-parte9` > sube las evidencias 8 a 12 > pull request `Evidencias de la parte 9` con `Closes #` en la descripción > **Parte 9. Seguridad** > fusiona y borra la rama.
 
 ---
 
@@ -543,7 +543,7 @@ Al corregir el código, GitHub cierra la alerta sola.
 
 Commit: `Añade la entrega al README`.
 
-**98.** Pull request `Entrega` con `Closes #` > **Parte 10. Entrega** > fusiona > borra la rama.
+**98.** Pull request `Entrega` con `Closes #` en la descripción > **Parte 10. Entrega** > fusiona > borra la rama.
 
 **99.** Comprueba, antes de entregar:
 - En el tablero, las diez tarjetas están en **Done**.
@@ -571,5 +571,5 @@ No cambies nada del repositorio, del tablero ni de la organización hasta tener 
 | No sale **Public** al cambiar la visibilidad del paquete | Te falta el paso 71: permitir paquetes públicos en la organización. |
 | No salen alertas de Dependabot | Comprueba el paso 77, que el pull request de `requests` esté fusionado en `main` y espera unos minutos. |
 | No sale la alerta de code scanning | Espera a que termine **CodeQL** en **Actions**. Si no aparece, revisa el paso 79. |
-| Una issue no se ha cerrado sola | El pull request no tenía `Closes #N`. Ciérrala a mano con un comentario que enlace el pull request (`#número`). |
+| Una issue no se ha cerrado sola | El pull request no tenía `Closes #N` en la descripción. Ciérrala a mano con un comentario que enlace el pull request (`#número`). |
 | GitHub no bloquea el token | Comprueba que **Push protection** está en **On** (paso 78). |
