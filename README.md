@@ -356,7 +356,7 @@ CMD ["python", "calculadora.py"]
 
 Commit: `Añade el Dockerfile`.
 
-El Dockerfile parte de una imagen con Python (`FROM`), copia la calculadora (`COPY`) y la ejecuta (`CMD`).
+Cada línea del Dockerfile empieza por una instrucción: `FROM` elige la imagen de partida (con Python), `WORKDIR` crea la carpeta de trabajo, `COPY` copia la calculadora y `CMD` la ejecuta al arrancar.
 
 **66.** En `docker`: `.github/workflows/publicar-imagen.yml` (ejemplo de la documentación de GitHub).
 
@@ -386,7 +386,7 @@ jobs:
           registry: ${{ env.REGISTRY }}
           username: ${{ github.actor }}
           password: ${{ secrets.GITHUB_TOKEN }}
-      # Calcula las etiquetas de la imagen a partir del tag del release
+      # Calcula las etiquetas de la imagen a partir del tag del release (lo crearás en el paso 70)
       - name: Extract metadata (tags, labels) for Docker
         id: meta
         uses: docker/metadata-action@9ec57ed1fcdbf14dcef7dfbe97b2010124a938b7
