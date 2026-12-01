@@ -205,7 +205,7 @@ GitHub avisa: *You can't commit to main because it is a protected branch*.
 
 **39.** 📸 **Evidencia 4** (`04-rama-protegida.png`): el cuadro **Propose changes** con ese aviso.
 
-**40.** Haz el commit en una rama nueva. Mensaje `Añade las normas del repositorio` (borra la descripción). En el nombre de la rama, cambia `TU_USUARIO-patch-1` por `normas` > **Propose changes**. En la página siguiente, título `Normas del repositorio`, descripción `Closes #` > **Parte 5. Rama protegida** > **Create pull request**.
+**40.** Haz el commit en una rama nueva. Mensaje `Añade las normas del repositorio` (borra la descripción). GitHub propone una rama nueva llamada `TU_USUARIO-patch-1`: cambia ese nombre por `normas` > **Propose changes**. En la página siguiente, título `Normas del repositorio`, descripción `Closes #` > **Parte 5. Rama protegida** > **Create pull request**.
 
 **41.** Sube la evidencia 4 a esta rama: selector de ramas > `normas` > carpeta `evidencias` > **Add file > Upload files** > `04-rama-protegida.png`. Mensaje `Evidencia de la parte 5`, en la rama `normas`.
 
