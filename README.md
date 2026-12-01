@@ -101,7 +101,7 @@ Al fusionar un pull request que lleve `Closes #N` en la **descripción** (el cua
 
 **19.** En el buscador de arriba, busca `language:python stars:>50000` (repositorios de Python con más de 50 000 estrellas). Entra en uno que te interese y pulsa **Star**.
 
-**20.** Marca con estrella otros dos: uno de una herramienta que uses en clase (por ejemplo, `microsoft/vscode` o `git/git`) y otro que encuentres tú con el buscador.
+**20.** Marca con estrella otros dos. Uno, de una herramienta que uses en clase: escribe su dirección en la barra del navegador (por ejemplo, `github.com/microsoft/vscode` o `github.com/git/git`). El otro, uno que encuentres tú con el buscador.
 
 **21.** 📸 **Evidencia 3** (`03-estrellas.png`): tu foto de perfil > **Stars**, con los tres repositorios.
 
