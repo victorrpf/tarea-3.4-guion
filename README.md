@@ -251,7 +251,7 @@ Añades una calculadora y un workflow que ejecuta sus pruebas con pytest en cada
 
 **50.** Crea la rama `ci-python` desde `main` con el selector de ramas.
 
-**51.** Con la rama `ci-python`: **Add file > Create new file**. Nombre: `calculadora.py`. Contenido:
+**51.** En la rama `ci-python`: **Add file > Create new file**. Nombre: `calculadora.py`. Contenido:
 
 ```python
 def sumar(a, b):
@@ -264,7 +264,7 @@ if __name__ == "__main__":
 
 Commit: `Añade la calculadora`, en la rama `ci-python`.
 
-**52.** Otro archivo en `ci-python`: `test_calculadora.py`.
+**52.** En la rama `ci-python`, crea otro archivo en la raíz del repositorio: `test_calculadora.py`.
 
 ```python
 from calculadora import sumar
@@ -276,7 +276,7 @@ def test_sumar():
 
 Commit: `Añade la prueba de sumar`.
 
-**53.** Otro archivo en `ci-python`: `requirements.txt`.
+**53.** En la rama `ci-python`, crea otro archivo en la raíz del repositorio: `requirements.txt`.
 
 ```
 pytest==9.2.0
@@ -284,7 +284,7 @@ pytest==9.2.0
 
 Commit: `Añade las dependencias`.
 
-**54.** El workflow, en `ci-python`: `.github/workflows/python-app.yml`. Cópialo tal cual: en YAML cuentan los espacios.
+**54.** En la rama `ci-python`, crea el workflow `.github/workflows/python-app.yml`. Cópialo tal cual: en YAML cuentan los espacios.
 
 ```yaml
 name: Python application
@@ -311,11 +311,11 @@ jobs:
 
 Commit: `Añade el workflow de CI`.
 
-**55.** Abre el pull request de `ci-python` a `main`. Título: `Integración continua con pytest`. Descripción: `Closes #` > **Parte 7. Integración continua**. **Create pull request**.
+**55.** Abre el pull request de la rama `ci-python` a `main`. Título: `Integración continua con pytest`. Descripción: `Closes #` > **Parte 7. Integración continua**. **Create pull request**.
 
 Salen dos comprobaciones **build**: primero en amarillo y, en un minuto, en verde (**All checks have passed**).
 
-**56.** Rompe el código a propósito, en `ci-python`: edita `calculadora.py` y cambia `a + b` por `a - b`. Commit: `Rompe sumar a propósito`.
+**56.** Rompe el código a propósito, en la rama `ci-python`: edita `calculadora.py` y cambia `a + b` por `a - b`. Commit: `Rompe sumar a propósito`.
 
 **57.** Vuelve al pull request y espera.
 
@@ -325,7 +325,7 @@ Sale en rojo (**All checks have failed**). En **Details**, el step **Test with p
 
 Esto es la integración continua: el pull request avisa de que algo se rompe antes de llegar a `main`.
 
-**59.** Arregla el código en `ci-python`: vuelve a poner `a + b`. Commit: `Arregla sumar`.
+**59.** Arregla el código en la rama `ci-python`: vuelve a poner `a + b`. Commit: `Arregla sumar`.
 
 **60.** Sube la evidencia 5 a la carpeta `evidencias` de la rama `ci-python`. Mensaje: `Evidencia de la parte 7`.
 
@@ -345,7 +345,7 @@ Desde ahora, un pull request con las pruebas en rojo no se puede fusionar.
 
 **64.** Crea la rama `docker` desde `main`.
 
-**65.** En `docker`, crea el archivo `Dockerfile`:
+**65.** En la rama `docker`, crea el archivo `Dockerfile` en la raíz del repositorio (al mismo nivel que `calculadora.py`, no dentro de ninguna carpeta). Se llama `Dockerfile`, sin extensión y con la D mayúscula:
 
 ```dockerfile
 FROM python:3.13-slim
@@ -358,7 +358,7 @@ Commit: `Añade el Dockerfile`.
 
 Cada línea del Dockerfile empieza por una instrucción: `FROM` elige la imagen de partida (con Python), `WORKDIR` crea la carpeta de trabajo, `COPY` copia la calculadora y `CMD` la ejecuta al arrancar.
 
-**66.** En `docker`: `.github/workflows/publicar-imagen.yml` (ejemplo de la documentación de GitHub).
+**66.** En la rama `docker`, crea el workflow `.github/workflows/publicar-imagen.yml` (ejemplo de la documentación de GitHub).
 
 ```yaml
 name: Publicar la imagen de Docker
@@ -404,7 +404,7 @@ jobs:
 
 Commit: `Añade el workflow que publica la imagen`.
 
-**67.** Abre el pull request de `docker` a `main`. Título: `Publicar la imagen de Docker`. Sin `Closes`.
+**67.** Abre el pull request de la rama `docker` a `main`. Título: `Publicar la imagen de Docker`. Sin `Closes`.
 
 Despliega las comprobaciones (flecha **∨**): las dos **build** llevan **Required**.
 
