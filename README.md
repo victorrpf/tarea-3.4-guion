@@ -86,7 +86,7 @@ Ojo: con **Intro** a secas, GitHub pide un repositorio. Pulsa **Esc** y usa **Ct
 - **Description**: `Tarea 3.4 de Entornos de Desarrollo`.
 - **Visibility**: cámbiala a **Public** (sale **Private**).
 - Activa **Add README**.
-- **Add .gitignore**: escribe `Python` y elígelo.
+- **Add .gitignore**: escribe `Python` y elígelo. (El `.gitignore` le dice a Git qué archivos no debe guardar en el repositorio. La plantilla de Python excluye los que se generan al ejecutar Python, como la carpeta `__pycache__` o los entornos virtuales `.venv`. En esta práctica no lo notarás, porque no ejecutas Python en tu ordenador, pero en tus proyectos evita subir archivos que sobran.)
 - **Add license**: **MIT License**.
 
 Deja vacío el cuadro de Copilot y pulsa **Create repository**.
@@ -111,7 +111,7 @@ Al fusionar un pull request que lleve `Closes #N` en la **descripción** (el cua
 
 ## Parte 4. Hola mundo y pull request
 
-Recorres el GitHub flow del tutorial [Hola mundo](https://docs.github.com/es/get-started/using-github/hello-world): rama, commits, pull request, revisión y fusión.
+(Esta parte sigue el GitHub flow del tutorial [Hola mundo](https://docs.github.com/es/get-started/using-github/hello-world) de GitHub: rama, commits, pull request, revisión y fusión. Aquí no tienes que hacer nada: sigue por el paso 23.)
 
 **23.** En el tablero, mueve **Parte 4** a **In Progress**.
 
